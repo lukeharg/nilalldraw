@@ -1,6 +1,39 @@
 {
  "stories": [
   {
+   "id": "d85d8725fde3",
+   "title": "What Farke is doing right at Leeds United",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o",
+   "snippet": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-11-29T00:02:04.000Z",
+   "firstSeen": "2026-11-29T04:21:43.714Z"
+  },
+  {
+   "id": "fec44b338c7c",
+   "title": "How 'clever' Damsgaard picked apart Man Utd",
+   "link": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo",
+   "snippet": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-11-29T00:02:01.000Z",
+   "firstSeen": "2026-11-29T04:21:43.714Z"
+  },
+  {
+   "id": "17677e6aead5",
+   "title": "Frattesi shows off Lazio ‘safety dog’ meme on live television as countdown reaches -5",
+   "link": "https://football-italia.net/frattesi-shows-off-lazio-safety-dog-meme-tv/",
+   "snippet": "Davide Frattesi couldn’t wait to show Lazio fans he is keeping up with a meme...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-11-28T23:04:34.000Z",
+   "firstSeen": "2026-11-29T04:21:43.714Z"
+  },
+  {
    "id": "f96d5b58c492",
    "title": "Match of the Day",
    "link": "https://www.bbc.co.uk/iplayer/episode/m00351f4",
@@ -87,6 +120,17 @@
    "section": "world",
    "published": "2026-11-28T22:10:58.000Z",
    "firstSeen": "2026-11-28T23:03:21.842Z"
+  },
+  {
+   "id": "aef3ea79a051",
+   "title": "Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw",
+   "link": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-11-28T21:59:00.000Z",
+   "firstSeen": "2026-11-29T04:21:43.714Z"
   },
   {
    "id": "9bada5732984",
@@ -329,6 +373,17 @@
    "section": "world",
    "published": "2026-11-28T19:15:52.000Z",
    "firstSeen": "2026-11-28T23:03:21.842Z"
+  },
+  {
+   "id": "581cdb6bfaf8",
+   "title": "Premier League top scorers 2026-27: who is leading race for the golden boot?",
+   "link": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
+   "snippet": "Find out which of the English top-flight’s sharp shooters are firing their way up the goalscoring charts",
+   "source": "The Guardian",
+   "sourceId": "guardian-premier-league",
+   "section": "premier-league",
+   "published": "2026-11-28T19:09:11.000Z",
+   "firstSeen": "2026-11-29T04:21:43.714Z"
   },
   {
    "id": "2a2f5139d549",
@@ -8645,83 +8700,6 @@
    "section": "world",
    "published": "2026-11-22T05:12:04.000Z",
    "firstSeen": "2026-11-22T13:43:29.445Z"
-  },
-  {
-   "id": "884d34a0745a",
-   "title": "Champion’s corner: KC Current win first NWSL Championship with 2-1 stunner over Spirit",
-   "link": "https://www.theguardian.com/football/2026/nov/21/nwsl-championship-washington-spirit-kansas-city-current",
-   "snippet": "Current’s opener came direct from a corner kick Debinha, Trinity Rodman trade goals in stoppage time Washington Spirit lose third consecutive NWSL final Read Jeff Rueter’s minute-by-minute report It took five years, 90 minutes and a goal…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-11-22T03:55:43.000Z",
-   "firstSeen": "2026-11-22T13:43:29.445Z"
-  },
-  {
-   "id": "a244b19114b2",
-   "title": "Kansas City Current stun Washington Spirit to win NWSL Championship – live reaction",
-   "link": "https://www.theguardian.com/football/live/2026/nov/21/washington-spirit-kansas-city-current-nwsl-championship-live-updates",
-   "snippet": "⚽️ Current win first NWSL Championship in club history ⚽️ Spirit lose third consecutive Championship ⚽️ Email Jeff | Newsletter sign-up | Instagram The KC Current posted their lineup first. Brazil netminder Lorena starts in goal behind a…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-11-22T03:38:23.000Z",
-   "firstSeen": "2026-11-22T03:51:30.171Z"
-  },
-  {
-   "id": "02708ca4496c",
-   "title": "Lionel Messi at center of red-card controversy as Inter Miami face early MLS playoff exit",
-   "link": "https://www.theguardian.com/football/2026/nov/21/lionel-messi-red-card-controversy-inter-miami-columbus-crew-mls-playoffs",
-   "snippet": "Messi booked for throwing ball into opponent’s face Columbus coach insists Argentine deserved red card Defending champions thrashed 3-0 in series opener Columbus Crew coach Laurent Courtois said Lionel Messi should have been sent off after…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-11-22T03:01:55.000Z",
-   "firstSeen": "2026-11-22T13:43:29.445Z"
-  },
-  {
-   "id": "5fa2b57c0dac",
-   "title": "'Unbelievable' - how Spurs teenager Williams-Barnett impressed on first start",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cm5y149qg4yqo",
-   "snippet": "Match of the Day pundit Joe Hart explains how teenager Luca Williams-Barnett caused problems for Ipswich Town on his first Premier League start for Tottenham in their 2-0 home win.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-22T00:13:01.000Z",
-   "firstSeen": "2026-11-22T03:51:30.171Z"
-  },
-  {
-   "id": "5c96912fb05c",
-   "title": "I wish referee had opportunity to see 'handball' again - Hart",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cme3dvk1kzgqo",
-   "snippet": "Match of the Day pundits Joe Hart and Alan Shearer disagree with Morgan Rogers being penalised for handball, as the Chelsea forward \"didn't make himself bigger\" with the use of his arms in his side's 4-1 defeat to Leeds United in the…",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-22T00:08:13.000Z",
-   "firstSeen": "2026-11-22T03:51:30.171Z"
-  },
-  {
-   "id": "75f03e96547d",
-   "title": "Naderi's 'lucky punch' keeps Rangers in touch",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckzd930mjp1po",
-   "snippet": "On a Saturday laden with Scottish Premiership goals, Ryan Naderi's was far from the most impressive - but vital for Rangers all the same.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-22T00:01:31.000Z",
-   "firstSeen": "2026-11-22T03:51:30.171Z"
-  },
-  {
-   "id": "000236b5fd47",
-   "title": "London City keep up title hunt with emphatic win over Crystal Palace",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6n83rrknrj2o",
-   "snippet": "London City Lionesses stay in the hunt for the Women's Super League title, with a statement second-half performance to give them a 6-2 win over Crystal Palace.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-21T23:14:10.000Z",
-   "firstSeen": "2026-11-22T03:51:30.171Z"
   }
  ]
 }
