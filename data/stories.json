@@ -1,6 +1,39 @@
 {
  "stories": [
   {
+   "id": "7c870ecd4fac",
+   "title": "Did 'brilliant' Maddison mean to score direct from corner?",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c9zr51lmpj88o",
+   "snippet": "Match of the Day's Shay Given analyses James Maddison's performance for Tottenham in their 2-0 win against Sunderland, as the midfielder found the net twice, including a magnificent strike directly from a corner.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-11-30T00:21:19.000Z",
+   "firstSeen": "2026-11-30T04:53:50.331Z"
+  },
+  {
+   "id": "759ed58a7792",
+   "title": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o",
+   "snippet": "Match of the Day's Shay Given believes that Arsenal's second goal should not have stood, as he says Gabriel fouled Man City goalkeeper Gianluigi Donnarumma in an incident that was checked by VAR.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-11-30T00:05:05.000Z",
+   "firstSeen": "2026-11-30T04:53:50.331Z"
+  },
+  {
+   "id": "bf11aa73b179",
+   "title": "'Clear as day!' - pundits baffled by Gyokeres handball call",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck4gnjw29lw8o",
+   "snippet": "Match of the Day's Gabby Logan, Conor Coady and Shay Given question the decision not to award a penalty for handball by Viktor Gyokeres in Arsenal's draw with Man City.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-11-30T00:05:03.000Z",
+   "firstSeen": "2026-11-30T04:53:50.331Z"
+  },
+  {
    "id": "d8b53a5017ba",
    "title": "Watch: Match of the Day",
    "link": "https://www.bbc.co.uk/iplayer/episode/m0035186",
@@ -142,6 +175,17 @@
    "section": "world",
    "published": "2026-11-29T21:20:47.000Z",
    "firstSeen": "2026-11-29T23:26:33.630Z"
+  },
+  {
+   "id": "9a90acfce948",
+   "title": "Elliot Anderson says Arsenal ‘protected’ by officials after City denied late penalty",
+   "link": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+   "snippet": "Midfielder fumes after ‘blatant’ handball Manchester City demand ‘full explanation’ Manchester City have demanded a “full explanation” from Pro Ref for several “key decisions” after they were denied a late penalty in a pulsating draw…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-11-29T21:20:44.000Z",
+   "firstSeen": "2026-11-30T04:53:50.331Z"
   },
   {
    "id": "a2b659074a89",
@@ -538,6 +582,17 @@
    "section": "world",
    "published": "2026-11-29T17:58:44.000Z",
    "firstSeen": "2026-11-29T23:26:33.630Z"
+  },
+  {
+   "id": "a805b1869444",
+   "title": "Listen: Reaction as Hearts overwhelm Celtic to claim vital three points",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pqjkb4",
+   "snippet": "Richard Gordon, Michael Stewart and Pat Bonner review Hearts 3-1 Celtic",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-11-29T17:48:00.000Z",
+   "firstSeen": "2026-11-30T04:53:50.331Z"
   },
   {
    "id": "b152263a97cb",
@@ -8953,50 +9008,6 @@
    "section": "world",
    "published": "2026-11-23T06:00:00.000Z",
    "firstSeen": "2026-11-23T16:43:21.322Z"
-  },
-  {
-   "id": "319684a0b897",
-   "title": "A festive classic, now available on BBC iPlayer",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m002mdy1",
-   "snippet": "Kate Winslet stars. Sometimes the heart needs a holiday to find where it truly belongs",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-23T01:30:27.000Z",
-   "firstSeen": "2026-11-27T15:44:50.113Z"
-  },
-  {
-   "id": "b404df73024a",
-   "title": "Did Liverpool 'get lucky' with red card decision?",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cq23jmklrj33o",
-   "snippet": "Match of the Day pundits Danny Murphy and Ashley Young believe that Liverpool were perhaps \"lucky\" when Manchester United's Leny Yoro was sent off in the 8th-minute at Anfield.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-22T23:59:59.000Z",
-   "firstSeen": "2026-11-23T04:30:06.103Z"
-  },
-  {
-   "id": "ae328f4f855a",
-   "title": "How 'outstanding' Tzolakis kept Brighton at bay",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cm702nzyl8pzo",
-   "snippet": "Match of the Day pundit Danny Murphy looks at how Hull goalkeeper Konstantinos Tzolakis was able to thwart high-flying Brighton in their 2-0 win over the Seagulls at the MKM Stadium.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-22T23:59:57.000Z",
-   "firstSeen": "2026-11-23T04:30:06.103Z"
-  },
-  {
-   "id": "7d8bfd17e803",
-   "title": "'We feel the pain': Pochettino on 4-0 defeat at Liverpool to start Manchester United era – video",
-   "link": "https://www.theguardian.com/football/video/2026/nov/22/we-feel-the-pain-pochettino-on-4-0-defeat-at-liverpool-to-start-manchester-united-era-video",
-   "snippet": "Liverpool thrashed 10-man Manchester United 4-0 at Anfield on Sunday to climb to fourth in the Premier League. But the defeat left United 19th, only one point above bottom-placed Crystal Palace. There was no new manager bounce for Mauricio…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-11-22T23:33:33.000Z",
-   "firstSeen": "2026-11-23T04:30:06.103Z"
   }
  ]
 }
