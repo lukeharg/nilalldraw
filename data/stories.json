@@ -1,6 +1,413 @@
 {
  "stories": [
   {
+   "id": "ee42960dcff2",
+   "title": "Celtic seek SFA answers over lack of penalty - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjzx9n3v2enwo",
+   "snippet": "Celtic seek answers over controversial decision as Rangers players attract interest.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-01T07:28:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "7cb6ece02b7d",
+   "title": "'I have team-mates whose families are on the front line'",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo",
+   "snippet": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-01T07:20:44.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "176feb15508d",
+   "title": "Kyra Cooney-Cross braces for ‘emotional’ Matildas homecoming after mother’s death",
+   "link": "https://www.theguardian.com/football/2026/dec/01/arsenal-kyra-cooney-cross-matildas-emotional-homecoming-vs-colombia-mother-cancer",
+   "snippet": "Midfielder to play in home town for first time since her mother died Australia host Colombia in second friendly in Geelong on 11 December Kyra Cooney-Cross is steeling herself for an emotional homecoming with the Matildas in front of…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-12-01T07:06:22.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "3ca739e897b2",
+   "title": "How Sirius went from ultimate choke to last-gasp Swedish title triumph",
+   "link": "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
+   "snippet": "After losing seemingly unassailable lead, Uppsala team’s dramatic last-day redemption seals first championship to leave rivals Hammarby disconsolate As the news came through that the final whistle had gone in Västerås, Sirius’s players…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-12-01T07:00:18.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "e7888191e10b",
+   "title": "Quiz! Ronaldo, Ronaldo or Ronaldinho?",
+   "link": "https://www.fourfourtwo.com/quiz/quiz-ronaldo-ronaldo-or-ronaldinho",
+   "snippet": "Can you pick the right Ronnie for each of these football facts?",
+   "source": "FourFourTwo",
+   "sourceId": "fourfourtwo",
+   "section": "world",
+   "published": "2026-12-01T07:00:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "1e40b0c7af4c",
+   "title": "After yet more VAR controversy - is a challenge system the answer?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo",
+   "snippet": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-01T06:47:55.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "eef8a09abc67",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cke893pq901no",
+   "snippet": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-01T06:15:39.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "3b2363435150",
+   "title": "Quickfire Quiz 257: Can you answer 10 questions in 90 seconds?",
+   "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-257",
+   "snippet": "Tackle these 10 football trivia questions about swansongs, shared owners, Atalanta and more!",
+   "source": "FourFourTwo",
+   "sourceId": "fourfourtwo",
+   "section": "world",
+   "published": "2026-12-01T06:00:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "24776c3ab0de",
+   "title": "Southampton win Spygate showdown and Cambridge savage Posh | Football Weekly – video",
+   "link": "https://www.theguardian.com/football/video/2026/dec/01/southampton-win-spygate-showdown-and-cambridge-savage-posh-football-weekly-video",
+   "snippet": "Max Rushden is joined by George Elek, Ali Maxwell and Will Unwin for an EFL special of Football Weekly",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-12-01T05:55:05.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "acf744a86685",
+   "title": "Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
+   "link": "https://www.theguardian.com/football/audio/2026/dec/01/southampton-win-spygate-showdown-cambridge-savage-posh-football-weekly-podcast",
+   "snippet": "Max Rushden is joined by George Elek, Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email. On the podcast today: an EFL special. Southampton win the…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-12-01T05:00:14.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "cb8316f380ba",
+   "title": "Can Wales shock Grainger in World Cup play-off?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo",
+   "snippet": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-01T04:29:25.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "e84ff34df271",
+   "title": "Ange Postecoglou calls up Cristiano Ronaldo Jr to train with father’s Al-Nassr team",
+   "link": "https://www.theguardian.com/football/2026/dec/01/cristiano-ronaldo-jr-trains-with-senior-al-nassr-team",
+   "snippet": "16-year-old trains on pitch as father works out in gym Ronaldo Jr aims to play alongside five-time Ballon d’Or winner, 41 Cristiano Ronaldo Junior, the son of the veteran Portuguese star, has trained with his father’s Saudi team Al-Nassr,…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-11-30T23:49:08.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "3f509f2a3bca",
+   "title": "Milan stars Rabiot and Moreira react to narrow win at Cagliari",
+   "link": "https://football-italia.net/milan-stars-rabiot-and-moreira-narrow-win/",
+   "snippet": "Yunus Musah has admitted Milan are playing to win the Scudetto, while Adrien Rabiot and...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-11-30T22:55:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "9de989c75346",
+   "title": "Amorim: ‘Ramos must keep it simple’ as Milan boss reveals Rabiot fitness concern",
+   "link": "https://football-italia.net/amorim-ramos-must-keep-it-simple-milan-rabiot/",
+   "snippet": "Ruben Amorim has urged Gonçalo Ramos to go back to basics, and has revealed that...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-11-30T22:35:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "43e96cf9861b",
+   "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o",
+   "snippet": "Tottenham forward Richarlison is the subject of more interest from Premier League clubs, Brighton eye two rising stars from Barcelona, Brentford are keen on Polish striker Wiktor Nowak, plus more.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-11-30T22:31:20.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "9cb44d9302fd",
+   "title": "Lotito gives cautious reaction to Lazio fans’ Olimpico return",
+   "link": "https://football-italia.net/lotito-gives-cautious-reaction-to-lazio-fans/",
+   "snippet": "Claudio Lotito has given a lukewarm response to the return of Lazio’s supporters to the...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-11-30T22:15:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "273e62df9bb6",
+   "title": "Serie A | Cagliari 0-1 Milan: Caprile gift hands Rabiot the points",
+   "link": "https://football-italia.net/serie-a-cagliari-0-1-milan-caprile-rabiot/",
+   "snippet": "Adrien Rabiot pounced on an early Elia Caprile blunder to give Milan a 1-0 win...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-11-30T21:37:37.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "1d4b4ebe5f7e",
+   "title": "Football Daily",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pqpyml",
+   "snippet": "Mark Chapman is joined by Chris Sutton, Andros Townsend and Rory Smith.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-11-30T21:23:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "63cc0c6690f1",
+   "title": "Roma plan Malen contract extension past 2030",
+   "link": "https://football-italia.net/roma-plan-malen-contract-extension-past-2030/",
+   "snippet": "Roma are preparing to open talks with Donyell Malen over an improved contract, as a...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-11-30T21:10:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "da5c04e584a5",
+   "title": "VAR is not going to go away and it may have just done Manchester City a favour | Barney Ronay",
+   "link": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
+   "snippet": "Rather than bemoan a system that broadcasters love in age of endless content, City should use their rage over the Gyökeres incident to fuel their season “The monkey’s out of the bottle, man.” “That’s not, like, even an expression.”…",
+   "source": "The Guardian",
+   "sourceId": "guardian-premier-league",
+   "section": "premier-league",
+   "published": "2026-11-30T21:00:40.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "89ef0cd8b796",
+   "title": "Three key questions as Lionesses' prepare for pivotal World Cup playoff",
+   "link": "https://www.skysports.com/football/news/12040/13618501/lionesses-reporter-notebook-three-key-questions-ahead-of-pivotal-world-cup-playoff-with-ukraine",
+   "snippet": "There are three questions looming over the England squad going into this must-win World Cup playoff against Ukraine.",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-11-30T20:50:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "c6a52e6619cc",
+   "title": "Juventus ready to swoop for Napoli’s Meret on a free",
+   "link": "https://football-italia.net/juventus-ready-to-swoop-for-napolis-meret/",
+   "snippet": "Juventus are ready to make a move for Alex Meret, who looks set to leave...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-11-30T20:40:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "e589424b4102",
+   "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o",
+   "snippet": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at last year's annual…",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-11-30T20:06:34.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "1bfa07a8f0ff",
+   "title": "Serie A | Lecce 1-2 Atalanta: La Dea hold on after hectic start",
+   "link": "https://football-italia.net/serie-a-lecce-1-2-atalanta-hectic-start/",
+   "snippet": "Eljif Elmas, Nikola Krstovic and Medon Berisha found the back of the net within four...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-11-30T19:34:01.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "d51f55207ae2",
+   "title": "A World Cup walkover? Five big questions before England’s playoff against Ukraine",
+   "link": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
+   "snippet": "The Lionesses are firm favourites but Sarina Wiegman has much to ponder as injuries have opened the door for less experienced players Without wanting to be disrespectful to Ukraine, how have we ended up in a position where the 2023 World…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-11-30T19:20:01.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "deab6eaee463",
+   "title": "BBC Women's Football Weekly",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pqplqd",
+   "snippet": "Ben Haines, Fran Kirby, Lisa Evans & Nia Jones preview a big week of World Cup play-offs!",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-11-30T19:14:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "bb4fd4afc14e",
+   "title": "Millwall release Baker-Boaitey after social media posts",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnp3nxlpeo",
+   "snippet": "Millwall terminate the contract of forward Benicio Baker-Boaitey after social media posts critical of senior figures at the club.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-11-30T19:00:59.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "3cd46123044c",
+   "title": "VAR-style manager challenges set for EFL Trophy trial",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o",
+   "snippet": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-11-30T18:59:27.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "d961f4fc0e4a",
+   "title": "Man City complain about five incidents in draw at Arsenal",
+   "link": "https://www.skysports.com/football/news/12040/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw",
+   "snippet": "Manchester City have complained about five separate incidents from their 2-2 draw at Arsenal in a formal letter written to Pro Ref on Monday, Sky Sports News understands.",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-11-30T18:51:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "7d8701b2dea1",
+   "title": "Serie A: Cagliari vs. Milan – Confirmed line-ups",
+   "link": "https://football-italia.net/serie-a-cagliari-milan-confirmed-line-ups/",
+   "snippet": "Goncalo Ramos is declared fit to start for Milan as they take on Cagliari in...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-11-30T18:47:58.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "077e74ad3194",
+   "title": "The making of Yassir Zabiri: how Racing Santander found La Liga’s latest sensation",
+   "link": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
+   "snippet": "A chance conversation on a flight to Uruguay, a three-minute video and a loan move to northern Spain has transformed the career of the striker Lounging in his chair and chewing gum like this was no big deal, carton of milk to his right,…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-11-30T18:31:18.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "6b2edd412f8f",
+   "title": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo",
+   "snippet": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-11-30T18:28:53.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "5cf4ac320ca7",
+   "title": "Pochettino: We need to stop being toxic at Man Utd",
+   "link": "https://www.skysports.com/football/news/12040/13618521/man-utd-boss-mauricio-pochettino-wants-to-rid-old-trafford-of-toxic-thinking-and-create-different-reality",
+   "snippet": "Mauricio Pochettino has called on everyone at Manchester United to \"stop being toxic\".",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-11-30T18:23:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "d9af385c3fb4",
+   "title": "Football Italia Show: Juventus slapped, Jones’ Inter progress, Lazio’s inspiring meme",
+   "link": "https://football-italia.net/football-italia-juventus-learn-jones-lazio/",
+   "snippet": "Lorenzo Bettoni and Richard Hall return with a fresh episode of the Football Italia Show...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-11-30T18:07:38.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "630584a009c0",
+   "title": "Celtic contact Scottish FA after penalty controversy vs Hearts",
+   "link": "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-11-30T18:00:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "d5ccd66a40a4",
+   "title": "How to follow Women's World Cup play-off qualifiers on BBC",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o",
+   "snippet": "Our Ask Me Anything team tell you how to follow the Women's World Cup play-off qualifiers on the BBC.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-11-30T17:54:33.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "cf4ffcb97e86",
+   "title": "Report: Kolo Muani fined by Juventus and risks suspension until 2027 in Serie A",
+   "link": "https://football-italia.net/juventus-fine-kolo-muani-risks-suspension-2027/",
+   "snippet": "Reports on Monday evening claim that Juventus have taken the decision to fine Randal Kolo...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-11-30T17:47:56.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
    "id": "e7a5306f2f69",
    "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
    "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o",
@@ -529,6 +936,28 @@
    "firstSeen": "2026-11-30T17:39:38.753Z"
   },
   {
+   "id": "0dcddb6d2ea9",
+   "title": "Which Premier League players are close to yellow-card suspensions?",
+   "link": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo",
+   "snippet": "Seventeen players are on the brink of a one-match ban in the 2026-27 Premier League.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-11-30T10:18:41.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
+   "id": "cc980b247215",
+   "title": "West Ham latest: Bowen injury latest",
+   "link": "https://www.skysports.com/football/live-blog/12040/13210475/west-ham-latest-news",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-11-30T10:00:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
    "id": "e0c9500ae0e4",
    "title": "HENRY WINTER: The Premier League have to step in amid Manchester City refereeing conspiracies",
    "link": "https://www.fourfourtwo.com/competition/henry-winter-the-premier-league-have-to-step-in-amid-manchester-city-refereeing-conspiracies",
@@ -1033,6 +1462,17 @@
    "section": "premier-league",
    "published": "2026-11-29T20:00:02.000Z",
    "firstSeen": "2026-11-29T23:26:33.630Z"
+  },
+  {
+   "id": "7bc983c786f5",
+   "title": "Transfer Centre LIVE! Man Utd, Man City and Arsenal targets on our podcast!",
+   "link": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-11-29T20:00:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
   },
   {
    "id": "2e90459cd61d",
@@ -2344,6 +2784,17 @@
    "firstSeen": "2026-11-28T23:03:21.842Z"
   },
   {
+   "id": "66d9be29370b",
+   "title": "Ipswich latest: O'Neil says his side are fit and ready for intense schedule",
+   "link": "https://www.skysports.com/football/live-blog/12040/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-11-28T20:00:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
    "id": "f7d814f3d9e2",
    "title": "Motherwell seal comfortable win over Hibernian to climb out of bottom two",
    "link": "https://www.skysports.com/football/motherwell-vs-hibernian/report/558420",
@@ -2553,6 +3004,17 @@
    "firstSeen": "2026-11-29T14:41:11.744Z"
   },
   {
+   "id": "a79050bba604",
+   "title": "Coventry latest: Yirenkyi closing in on return to squad",
+   "link": "https://www.skysports.com/football/live-blog/12040/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-11-28T18:00:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
+  },
+  {
    "id": "c233f150f592",
    "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
    "link": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o",
@@ -2595,6 +3057,17 @@
    "section": "world",
    "published": "2026-11-28T17:32:46.000Z",
    "firstSeen": "2026-11-28T23:03:21.842Z"
+  },
+  {
+   "id": "b69fee6375b3",
+   "title": "Leeds latest: 'Horrible? We're good to watch,' says Farke",
+   "link": "https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-11-28T17:30:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
   },
   {
    "id": "2c5ca972632b",
@@ -3354,6 +3827,17 @@
    "section": "world",
    "published": "2026-11-27T23:00:00.000Z",
    "firstSeen": "2026-11-28T00:47:36.684Z"
+  },
+  {
+   "id": "f9880d8ca57b",
+   "title": "Forest latest: Glasner on aim for back-to-back PL wins at Hull",
+   "link": "https://www.skysports.com/football/live-blog/12040/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-11-27T23:00:00.000Z",
+   "firstSeen": "2026-12-01T08:01:40.152Z"
   },
   {
    "id": "05bbcb2ad9d9",
@@ -8513,380 +8997,6 @@
    "section": "world",
    "published": "2026-11-24T08:08:33.000Z",
    "firstSeen": "2026-11-24T16:39:00.512Z"
-  },
-  {
-   "id": "f4e8796840a4",
-   "title": "Nwaneri at risk of becoming Arsenal’s forgotten teenager on return with Dortmund",
-   "link": "https://www.theguardian.com/football/2026/nov/24/ethan-nwaneri-arsenal-dortmund-mikel-arteta-champions-league",
-   "snippet": "Youngest player to appear in Premier League is struggling to establish himself on loan at the Bundesliga club Ethan Nwaneri has one record Max Dowman can never break. It is more than four years since he became the youngest player to appear…",
-   "source": "The Guardian",
-   "sourceId": "guardian-champions-league",
-   "section": "champions-league",
-   "published": "2026-11-24T08:00:11.000Z",
-   "firstSeen": "2026-11-24T16:39:00.512Z"
-  },
-  {
-   "id": "8bc847e0377f",
-   "title": "De Bruyne’s Napoli return will remind Manchester City what they are missing",
-   "link": "https://www.theguardian.com/football/2026/nov/24/kevin-de-bruyne-napoli-manchester-city-champions-league",
-   "snippet": "Even without the charges, the Belgian maestro will be an unwelcome throwback to happier times for Enzo Maresca As Manchester City come to terms with turbulence, one of their all-time greats has flown in to remind them of the best of times.…",
-   "source": "The Guardian",
-   "sourceId": "guardian-champions-league",
-   "section": "champions-league",
-   "published": "2026-11-24T08:00:10.000Z",
-   "firstSeen": "2026-11-24T16:39:00.512Z"
-  },
-  {
-   "id": "4b6e823f69b7",
-   "title": "Podcast: Hibs & Dundee hurting as confidence grows at Rangers",
-   "link": "https://www.bbc.co.uk/sounds/play/p0ppl6tf",
-   "snippet": "Can Dundee respond to 8-0? Hibs chase a rare home win and Rangers turn up the heat.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-24T08:00:00.000Z",
-   "firstSeen": "2026-11-24T16:39:00.512Z"
-  },
-  {
-   "id": "04f239c86388",
-   "title": "Celtic duo Duran and Nygren attract interest - gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6d71gjnznz2o",
-   "snippet": "Premier League club keep an eye on Celtic summer signing as Serie A sides monitor the champion's Swedish midfielder...",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-24T07:53:41.000Z",
-   "firstSeen": "2026-11-24T16:39:00.512Z"
-  },
-  {
-   "id": "4fa327169502",
-   "title": "Wolves are clicking, Stoke are dreaming - but could QPR be dark horses?",
-   "link": "https://www.skysports.com/football/news/12040/13615599/wolves-hit-their-stride-stoke-continue-to-dream-but-can-they-last-the-course-and-are-qpr-dark-horses-of-championship",
-   "snippet": "",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-11-24T07:00:00.000Z",
-   "firstSeen": "2026-11-24T16:39:00.512Z"
-  },
-  {
-   "id": "0a2a8ddd4ccf",
-   "title": "Why has De Bruyne struggled at Napoli as he returns to Man City?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqglreexkk06o",
-   "snippet": "Kevin de Bruyne's move to Napoli last summer was supposed to mark a continuation of his glittering decade at Manchester City as he approaches the twilight years of his career.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-24T06:57:16.000Z",
-   "firstSeen": "2026-11-24T16:39:00.512Z"
-  },
-  {
-   "id": "77d9958e4d15",
-   "title": "Two goals in 15 games - what's going on with Gyokeres?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cklylr15gr2do",
-   "snippet": "Arsenal have made an impressive start to the campaign but it has been a frustrating one for striker Viktor Gyokeres.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-24T06:45:27.000Z",
-   "firstSeen": "2026-11-24T16:39:00.512Z"
-  },
-  {
-   "id": "5e737b219e0c",
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cke89ve1lnzvo",
-   "snippet": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-24T06:42:40.000Z",
-   "firstSeen": "2026-11-24T16:39:00.512Z"
-  },
-  {
-   "id": "b5f27bc1c5c7",
-   "title": "115 days, 39 private-jet flights, one election - Infantino's globetrotting",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmkgk22w3vlvo",
-   "snippet": "Fifa president Gianni Infantino's globetrotting by private jet since his plan to sell off a stake in the World Cup has come under scrutiny.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-24T06:16:53.000Z",
-   "firstSeen": "2026-11-24T16:39:00.512Z"
-  },
-  {
-   "id": "56daed937515",
-   "title": "Who has made Troy's Premier League team of the week?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c34gn2p5d0zwo",
-   "snippet": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-23T23:26:35.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "0581e91e0851",
-   "title": "Key questions as Rangers host Aberdeen & Dundee visit Hibs",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqe9kvdr2mmyo",
-   "snippet": "What are the key things to look out for as Rangers host Aberdeen while Hibernian entertain Dundee in the Scottish Premiership on Tuesday?",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-23T23:07:48.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "c09a37ab9898",
-   "title": "Andrews praises 'versatile' Lewis-Potter",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6z0kdgz39p3o",
-   "snippet": "Brentford manager Keith Andrews praises the performance of Keane Lewis-Potter, who scored twice in his side's 4-0 win against Everton.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-23T22:59:14.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "7f013aa36951",
-   "title": "Moyes questions Tarkowski red in Brentford loss",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cq4gnk062y8go",
-   "snippet": "Everton manager David Moyes questions whether the force of James Tarkowski's challenge was taken into consideration, after the defender was shown a red card in his side's 4-0 loss by Brentford.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-23T22:54:51.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "2d59a1c5153f",
-   "title": "Tarkowski's first Premier League red ruins Moyes' night - was it deserved?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmqx5eynvpqno",
-   "snippet": "Everton captain James Tarkowski was sent off for the first time in his Premier League career in Monday's 4-0 loss at Brentford - but was it a harsh decision?",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-23T22:43:39.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "a83903f82b18",
-   "title": "Papers: Brentford defender emerges as Man Utd target as January budget revealed",
-   "link": "https://www.skysports.com/football/news/12040/13615837/man-utd-transfer-news-brentford-defender-nathan-collins-emerges-as-january-target-paper-talk",
-   "snippet": "The top stories and transfer rumours from Tuesday's newspapers...",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-11-23T22:40:00.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "8f2afcb9cc10",
-   "title": "Janelt scores stunner as Brentford beat 10-man Everton",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c5gm3jlw7l7xo",
-   "snippet": "Watch highlights as Brentford earn a comfortable 3-0 win against 10-man Everton in the Premier League, including a great goal by Vitaly Janelt.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-23T22:31:27.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "83eb7b42205f",
-   "title": "Brentford 4-0 Everton: Premier League – as it happened",
-   "link": "https://www.theguardian.com/football/live/2026/nov/23/brentford-v-everton-premier-league-live",
-   "snippet": "A terrific performance from Brentford, who ran all over Everton and were well in control even before James Tarkowski’s red card Later tonight, Sky are doing something on the best centre-back partnerships in the Premier League era. Is this…",
-   "source": "The Guardian",
-   "sourceId": "guardian-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-23T22:13:21.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "1e53a7cc8932",
-   "title": "Lewis-Potter double and Janelt stunner ease Brentford past 10-man Everton",
-   "link": "https://www.theguardian.com/football/2026/nov/23/brentford-everton-premier-league-match-report",
-   "snippet": "It was a record-breaking occasion in more ways than one. David Moyes made history for Everton, edging clear of Harry Catterick by overseeing his 593rd game in charge of the club, but calamitous defending ruined the Scot’s evening and…",
-   "source": "The Guardian",
-   "sourceId": "guardian-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-23T22:09:41.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "2dbb40fa485c",
-   "title": "Como interested in Manchester United’s Zirkzee following long-term Kean setback",
-   "link": "https://football-italia.net/como-interested-in-manchester-uniteds-zirkzee/",
-   "snippet": "Reports in Italy claim that Como have joined a list of Serie A sides interested...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-11-23T21:57:40.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "08e0f49408ba",
-   "title": "MNC: Leeds dreaming of Europe and when's the right time to start a young player?",
-   "link": "https://www.bbc.co.uk/sounds/play/p0ppk3nb",
-   "snippet": "Mark Chapman is joined by Conor Coady, Chris Sutton and Rory Smith.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-23T21:48:00.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "823bcd75080e",
-   "title": "Arsenal and PSG keen on Nusa - Tuesday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm8x0grpder5o",
-   "snippet": "Arsenal and PSG are both looking at a move for RB Leipzig winger Antonio Nusa, Xabi Alonso has Chelsea hierarchy backing, Liverpool open contract talks with keeper Alisson Becker, plus more.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-23T21:41:52.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "181f47b95673",
-   "title": "Serie A | Monza 3-0 Fiorentina: Viola misery as Varela hits 11 goals in 11 games",
-   "link": "https://football-italia.net/serie-a-monza-3-0-fiorentina-viola-misery/",
-   "snippet": "Gustavo Varla is now up to 11 goals from his first 11 appearances in Serie...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-11-23T21:39:00.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "0f40bb099a46",
-   "title": "Lewis-Potter scores twice as Brentford thump four past 10-man Everton",
-   "link": "https://www.skysports.com/football/brentford-vs-everton/report/559546",
-   "snippet": "Keane Lewis-Potter’s first-half double set Brentford on their way to a comprehensive 4-0 Premier League win over 10-man Everton.",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-11-23T21:30:00.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "e38cce0aa6c1",
-   "title": "De Bruyne's feelings for Man City will 'never change'",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cxq6e9vlp39jo",
-   "snippet": "Kevin de Bruyne says he has \"love\" for Manchester City's owners and his feelings for the club will \"never change\" despite being found guilty of breaching the Premier League's financial rules.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-23T21:05:23.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "003aa60ba943",
-   "title": "Hosting World Cup means decade of excitement - Weir",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c95y1kjvxmdyo",
-   "snippet": "Scotland captain Caroline Weir says hosting the 2035 Women's World Cup along with England, Northern Ireland and Wales will usher in \"an amazing decade of excitement\" for the game in her homeland.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-23T21:03:42.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "58d2b952eef8",
-   "title": "The 2035 Women’s World Cup has huge potential for women and girls in UK",
-   "link": "https://www.theguardian.com/football/2026/nov/23/2035-womens-world-cup-potential-women-girls-uk",
-   "snippet": "Maximising the societal impact of the tournament, especially combating misogyny, should be a top priority The announcement that the 2035 Women’s World Cup will be hosted in England, Scotland, Wales and Northern Ireland has finally come…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-11-23T21:02:10.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "06e9714d8d9a",
-   "title": "Allegri: ‘Losing to Man City won’t be decisive for Napoli, club making assessments’",
-   "link": "https://football-italia.net/allegri-losing-to-man-city-wont-be-decisive/",
-   "snippet": "Massimiliano Allegri maintained his stance that Tuesday’s Champions League match against Manchester City will not...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-11-23T20:31:50.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "1a7265b2b7c0",
-   "title": "De Bruyne hits back at Napoli exit rumours and comments on Man City guilty verdict",
-   "link": "https://football-italia.net/de-bruyne-hits-back-at-napoli-exit-rumours/",
-   "snippet": "Kevin De Bruyne had plenty to say ahead of his return to the Etihad Stadium...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-11-23T19:59:45.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "1d6490c23628",
-   "title": "Are Man Utd genuinely in a relegation battle?",
-   "link": "https://www.skysports.com/football/news/12040/13615552/are-manchester-united-in-a-relegation-battle-gary-neville-and-jamie-carragher-assess-their-survival-chances",
-   "snippet": "What started as a blip has become a problem far more systemic for Man Utd.",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-11-23T19:45:00.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "b1821e9dac2d",
-   "title": "Carra: Chelsea must sign centre-back or achieve nothing",
-   "link": "https://www.skysports.com/football/news/12040/13615767/chelsea-must-sign-centre-back-or-will-achieve-nothing-with-levi-colwill-and-wesley-fofana-says-jamie-carragher",
-   "snippet": "Jamie Carragher believes Chelsea must sign a dominant centre-back or they will have \"no chance of achieving anything\".",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-11-23T19:37:00.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "8dfd54a6d10e",
-   "title": "Serie A: Monza vs. Fiorentina – Confirmed line-ups and updates",
-   "link": "https://football-italia.net/serie-a-monza-fiorentina-confirmed-line-ups/",
-   "snippet": "Gustavo Varela leads the line for Monza, and Fiorentina have made just one change to...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-11-23T18:55:05.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "1a97130c53b2",
-   "title": "Why Juventus replaced graphics with children’s drawings during 4-0 Venezia win",
-   "link": "https://football-italia.net/why-juventus-replaced-graphics-with-drawings/",
-   "snippet": "Sharp-eyed supporters may have noticed that Juventus replaced their line-up graphics with a series of...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-11-23T17:53:51.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "f4303f1bc945",
-   "title": "Football Italia Show: Malen on fire, Inter’s old problem & Amorim learns from Man Utd mistakes",
-   "link": "https://football-italia.net/football-italia-malen-fire-inter-problem-milan/",
-   "snippet": "Lorenzo Bettoni and Giancarlo Rinaldi are back with the first weekly episode of the Football...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-11-23T17:52:45.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
-  },
-  {
-   "id": "ad56baecb909",
-   "title": "Madness erupts as Sevilla deny Betis in wild end to Spain’s ‘derby of derbies’",
-   "link": "https://www.theguardian.com/football/2026/nov/23/sevilla-real-betis-seville-derby-la-liga-kike-salas",
-   "snippet": "Rivals have been heading in opposite directions in recent years but latest clash showed some things never change “If we didn’t celebrate a goal, especially in this game, that would be madness,” Kike Salas said. Instead, this was madness,…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-11-23T17:49:56.000Z",
-   "firstSeen": "2026-11-24T03:33:40.912Z"
   }
  ]
 }
