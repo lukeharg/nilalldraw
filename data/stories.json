@@ -1,6 +1,149 @@
 {
  "stories": [
   {
+   "id": "114f9023505a",
+   "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o",
+   "snippet": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-04T23:36:57.000Z",
+   "firstSeen": "2026-12-05T04:59:18.385Z"
+  },
+  {
+   "id": "020e54dcbf53",
+   "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo",
+   "snippet": "Bradford City beat seventh-tier Wimborne Town 2-0 in the second round of the FA Cup to advance to the third round.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-04T23:23:04.000Z",
+   "firstSeen": "2026-12-05T04:59:18.385Z"
+  },
+  {
+   "id": "4c2b33dbd6bf",
+   "title": "European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
+   "link": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+   "snippet": "Olise strike helps Bayern reclaim top spot in Bundesliga Pobega earns Bologna 1-0 win against Roma in Serie A Bayern Munich scraped past promoted Paderborn 1-0 on Friday to ⁠reclaim top spot in the Bundesliga, with third-choice goalkeeper…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-12-04T23:05:26.000Z",
+   "firstSeen": "2026-12-05T04:59:18.385Z"
+  },
+  {
+   "id": "76ab983c8bae",
+   "title": "Papers: Real Madrid amused by Man Utd pursuit of highly-touted starlet",
+   "link": "https://www.skysports.com/football/news/12040/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk",
+   "snippet": "The top stories and transfer rumours from Saturday's newspapers...",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-12-04T23:00:00.000Z",
+   "firstSeen": "2026-12-05T04:59:18.385Z"
+  },
+  {
+   "id": "5ceb76d5126b",
+   "title": "European giants eye Donnarumma - Saturday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko",
+   "snippet": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-04T22:51:24.000Z",
+   "firstSeen": "2026-12-05T04:59:18.385Z"
+  },
+  {
+   "id": "0f7fd2a6d978",
+   "title": "Gasperini: ‘Roma just couldn’t find the goal, we created a lot of chances to score’",
+   "link": "https://football-italia.net/gasperini-roma-just-couldnt-find-the-goal/",
+   "snippet": "Gian Piero Gasperini feels that Roma did not put in a terrible performance during their...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-12-04T22:17:24.000Z",
+   "firstSeen": "2026-12-05T04:59:18.385Z"
+  },
+  {
+   "id": "8f1d80033773",
+   "title": "Skorupski the best penalty saver in Europe’s top five leagues after stopping Malen",
+   "link": "https://football-italia.net/skorupski-the-best-penalty-saver-in-europe/",
+   "snippet": "Bologna goalkeeper Lukasz Skorupski has now saved more penalties than any other goalkeeper in Europe’s...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-12-04T21:58:32.000Z",
+   "firstSeen": "2026-12-05T04:59:18.385Z"
+  },
+  {
+   "id": "065a23acc185",
+   "title": "Saudi official Alalshikh to revive interest in Derby takeover",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo",
+   "snippet": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-04T21:58:19.000Z",
+   "firstSeen": "2026-12-05T04:59:18.385Z"
+  },
+  {
+   "id": "f3b1a19b358c",
+   "title": "Livingston come from behind to beat Raith Rovers",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o",
+   "snippet": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-04T21:55:35.000Z",
+   "firstSeen": "2026-12-05T04:59:18.385Z"
+  },
+  {
+   "id": "525ff4cc4ae7",
+   "title": "Serie A | Bologna 1-0 Roma: Gasperini’s unbeaten run comes to an end",
+   "link": "https://football-italia.net/serie-a-bologna-1-0-roma-unbeaten-run-over/",
+   "snippet": "Roma’s 13-match unbeaten start to the Serie A season ended at the hands of Bologna,...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-12-04T21:38:47.000Z",
+   "firstSeen": "2026-12-05T04:59:18.385Z"
+  },
+  {
+   "id": "c0ceddc13562",
+   "title": "Roma lose Wesley to concerning injury after 13 minutes of Bologna clash",
+   "link": "https://football-italia.net/roma-lose-wesley-after-13-minutes-vs-bologna/",
+   "snippet": "Roma wing-back Wesley Franca was forced off in the 14th minute of his side’s Serie...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-12-04T20:51:21.000Z",
+   "firstSeen": "2026-12-05T04:59:18.385Z"
+  },
+  {
+   "id": "ad7df8ecde5c",
+   "title": "Bristol Rovers appoint Evatt as boss",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo",
+   "snippet": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-04T20:48:21.000Z",
+   "firstSeen": "2026-12-05T04:59:18.385Z"
+  },
+  {
+   "id": "739477671543",
+   "title": "Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
+   "link": "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
+   "snippet": "The club is just an idea that used to feel irresistible. In reality it’s only there as long as anyone cares enough to make it work Are Manchester United in a relegation battle? Are they though? Because we’re talking Manchester United here.…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-12-04T20:00:05.000Z",
+   "firstSeen": "2026-12-05T04:59:18.385Z"
+  },
+  {
    "id": "5a3208807379",
    "title": "Serie A Liveblog: Bologna vs. Roma",
    "link": "https://football-italia.net/serie-a-liveblog-bologna-vs-roma/",
@@ -703,6 +846,17 @@
    "section": "world",
    "published": "2026-12-04T10:18:11.000Z",
    "firstSeen": "2026-12-04T20:00:35.731Z"
+  },
+  {
+   "id": "1360e0f8b330",
+   "title": "'New chapter' for Gateshead as takeover completed",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cry86y2e87wno",
+   "snippet": "Gateshead FC confirms that a takeover of the club by a US private investment group has been completed.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-04T10:11:30.000Z",
+   "firstSeen": "2026-12-05T04:59:18.385Z"
   },
   {
    "id": "946a4d859af7",
@@ -7688,314 +7842,6 @@
    "section": "world",
    "published": "2026-11-28T06:30:34.000Z",
    "firstSeen": "2026-11-28T14:40:57.673Z"
-  },
-  {
-   "id": "3a17b7369a2b",
-   "title": "USWNT seal Women’s World Cup qualification with 8-0 win over El Salvador",
-   "link": "https://www.theguardian.com/football/2026/nov/27/uswnt-el-salvador-womens-world-cup-qualifier",
-   "snippet": "US goes up 7-0 over El Salvador by half-time Win secures spot at 2027 World Cup and 2028 Olympics The United States’ place at a Women’s World Cup is treated as a foregone conclusion, but Friday’s all-or-nothing qualifier against El…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-11-28T04:14:42.000Z",
-   "firstSeen": "2026-11-28T14:40:57.673Z"
-  },
-  {
-   "id": "b08dd2bc1d86",
-   "title": "Columbus Crew eliminate Messi and Inter Miami from MLS playoffs with stoppage-time strike",
-   "link": "https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi",
-   "snippet": "Santiago Rodríguez strikes in stoppage time to seal win Inter Miami fail to defend 2025 MLS Cup title. Messi retired internationally earlier this year Inter Miami’s quest to defend their MLS Cup title is over. The South Florida side had…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-11-28T03:53:14.000Z",
-   "firstSeen": "2026-11-28T14:40:57.673Z"
-  },
-  {
-   "id": "257847c76a23",
-   "title": "What went wrong for Alonso's Chelsea at Forest?",
-   "link": "https://www.skysports.com/football/news/12040/13617391/xabi-alonso-called-for-chelsea-to-get-back-to-fundamentals-before-slipping-to-new-low-at-nottingham-forest",
-   "snippet": "Xabi Alonso called for his Chelsea side to get back to the fundamentals before kick-off - and then watched on as they were outworked and outclassed on their way to a miserable 3-2 defeat at Nottingham Forest.",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-11-27T23:40:00.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "d3265785ed7c",
-   "title": "Papers: Man Utd in running for Paz, but Champions League key",
-   "link": "https://www.skysports.com/football/news/12040/13617280/manchester-united-transfer-news-red-devils-still-in-running-for-comos-nico-paz-paper-talk",
-   "snippet": "The top stories and transfer rumours from Saturday's newspapers...",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-11-27T23:00:00.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "f9880d8ca57b",
-   "title": "Forest latest: Glasner on aim for back-to-back PL wins at Hull",
-   "link": "https://www.skysports.com/football/live-blog/12040/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "snippet": "",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-11-27T23:00:00.000Z",
-   "firstSeen": "2026-12-01T08:01:40.152Z"
-  },
-  {
-   "id": "05bbcb2ad9d9",
-   "title": "Wilshere v Ramsey - Arsenal legends treading similar managerial paths",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm1dvn9w1px4o",
-   "snippet": "Eighteen years after making their Premier League debuts two minutes apart, Jack Wilshere and Aaron Ramsey meet as managers.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-27T22:58:49.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "68f1211ca840",
-   "title": "Ayr beat Largs to book place in Scottish Cup fourth round",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cm62pw2e18dwo",
-   "snippet": "Watch the goals from Ayr United's Scottish Cup win over Largs Thistle.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-27T22:57:03.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "3262d9ea7f17",
-   "title": "Glasner praises 'smart' Igor Jesus after Chelsea win",
-   "link": "https://www.bbc.co.uk/sport/football/videos/ck7v2lpe2rpgo",
-   "snippet": "Nottingham Forest head coach Oliver Glasnerpraises the perfomance of striker Igor Thiago impressive 3-2 home win against a struggling Chelsea in the Premier League.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-27T22:47:57.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "616b0d7df184",
-   "title": "Chelsea must stick together in 'difficult moment' - Alonso",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cq3dgpj5xn0do",
-   "snippet": "Chelsea manager Xabi Alonso's calls for togetherness after his side fall to a third defeat in a row against a Nottingham Forest side that has struggled for form this season in the Premier League.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-27T22:45:22.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "b5e27d758b86",
-   "title": "Nottingham Forest 3-2 Chelsea: Premier League – as it happened",
-   "link": "https://www.theguardian.com/football/live/2026/nov/27/nottingham-forest-v-chelsea-premier-league-live",
-   "snippet": "Morgan Gibbs-White scored twice to condemn Chelsea to a third successive Premier League defeat Forest get the game started. What to expect? Well, Forest have only scored nine goals in their 11 matches. That’s a rate of 0.82 goals per game;…",
-   "source": "The Guardian",
-   "sourceId": "guardian-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-27T22:42:41.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "28dfec43cf61",
-   "title": "Bremen fight back to earn draw in six-goal thriller",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cm0qjlq19qw3o",
-   "snippet": "Bundesliga bottom side Borussia M'gladbach miss out on a much needed three points after surrendering a 3-1 lead at Werder Bremen.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-27T22:37:16.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "68412e877c9e",
-   "title": "‘My Tottenham was born’: De Zerbi harks back to opening defeat for Sunderland return",
-   "link": "https://www.theguardian.com/football/2026/nov/27/roberto-de-zerbi-tottenham-sunderland",
-   "snippet": "Spurs head coach intends to draw on last season’s trauma Italian praises club after Williams-Barnett signs contract Tottenham’s trip to Sunderland takes Roberto De Zerbi back to the start. The Italian’s first game as the club’s manager…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-11-27T22:30:22.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "8564f0c311e0",
-   "title": "Arteta sets Arsenal 100-point Premier League target to emulate Manchester City",
-   "link": "https://www.theguardian.com/football/2026/nov/27/arteta-sets-arsenal-100-point-premier-league-target-to-emulate-manchester-city",
-   "snippet": "‘It’s only been done once and that’s what we want’ Arteta not being drawn on City’s financial charges Mikel Arteta has set Arsenal the ­target of emulating Manchester City by becoming only the second team in Premier League history to…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-11-27T22:30:22.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "c9dc5618023d",
-   "title": "Gibbs-White scores twice as Forest beat struggling Chelsea",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o",
-   "snippet": "Igor Jesus' stunning volley and two goals from Morgan Gibbs-White help Nottingham Forest beat a struggling Chelsea side, who lose their third Premier League game in a row.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-27T22:30:22.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "7b321156cf15",
-   "title": "Spygate tensions erupt at Southampton after Finn Azaz’s cry-baby celebration riles Boro",
-   "link": "https://www.theguardian.com/football/2026/nov/27/southampton-middlesbrough-championship-match-report-spygate-finn-azaz",
-   "snippet": "When asked whether he had any regrets about running the length of the pitch to goad the Middlesbrough supporters he used to call his own with a mock crying celebration, Finn Azaz was unequivocal. “None whatsoever,” said the Southampton…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-11-27T22:11:28.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "10abdda4fdf5",
-   "title": "Gibbs-White and Igor Jesus fire Nottingham Forest past shaky Chelsea",
-   "link": "https://www.theguardian.com/football/2026/nov/27/nottingham-forest-chelsea-premier-league-match-report",
-   "snippet": "Wesley Fofana, as a former Leicester player, might have expected the celebrating Nottingham Forest fans to give him a hard time. But, at the end of a week in which he invited opprobrium by making light of missing a penalty at Liverpool in…",
-   "source": "The Guardian",
-   "sourceId": "guardian-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-27T22:10:35.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "5903933f0861",
-   "title": "Southampton sink Middlesbrough in ill-tempered first meeting since 'Spygate'",
-   "link": "https://www.skysports.com/football/southampton-vs-middlesbrough/report/560709",
-   "snippet": "Southampton's unbeaten start to the season at St Mary's continued as they beat leaders Middlesbrough 2-0.",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-11-27T22:00:00.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "482a891d5567",
-   "title": "Gibbs-White stars, Fofana struggles - player ratings for Forest v Chelsea",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmwy85xxjgxvo",
-   "snippet": "Morgan Gibbs-White scored twice as Nottingham Forest beat Chelsea 3-2 at the City Ground for the first time since 1997.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-27T21:59:48.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "9a98325b5a54",
-   "title": "Report: Juventus and Inter on alert as Donnarumma could leave Manchester City",
-   "link": "https://football-italia.net/juventus-inter-donnarumma-manchester-city/",
-   "snippet": "Gianluigi Donnarumma’s time at Manchester City could end after just two seasons, with the Italy...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-11-27T21:58:31.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "867242f7d060",
-   "title": "Celtic defend head of security amid Green Brigade row",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck1ewjw1qqn7o",
-   "snippet": "Celtic defend their head of security Mark Hargreaves and the action taken against the Green Brigade last season.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-27T21:50:01.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "a44fa46d4bb0",
-   "title": "Forest beat Chelsea to heap pressure on Alonso as Fofana is booed",
-   "link": "https://www.skysports.com/football/nottingham-forest-vs-chelsea/report/559562",
-   "snippet": "Morgan Gibbs-White scored two in Nottingham Forest’s 3-2 win over Chelsea at the City Ground as the crisis deepened for Xabi Alonso.",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-11-27T21:45:00.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "b450a9c69e02",
-   "title": "Serie A | Venezia 0-0 Bologna: Stanković and Skorupski stand firm in stalemate",
-   "link": "https://football-italia.net/venezia-0-0-bologna-stankovic-skorupski/",
-   "snippet": "Filip Stanković and Łukasz Skorupski were the stars at the Penzo as bottom-of-the-table Venezia held...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-11-27T21:40:12.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "b5e2e276ef57",
-   "title": "'You're not welcome here' - Chelsea fans turn on Fofana",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmqlqeqd4wg5o",
-   "snippet": "Chelsea defender Wesley Fofana is booed by his own fans during the Premier League defeat at Nottingham Forest after a controversial interview.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-27T21:31:54.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "5204db221b2b",
-   "title": "Champions League to be a factor in Paz move - Saturday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqvg23jg6x78o",
-   "snippet": "Manchester United may lose the chance to sign Nico Paz without Champions League qualification, Arsenal also want the Como midfielder and Liverpool eye Lamine Camara.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-27T21:19:27.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "1556d9175f56",
-   "title": "Former Leeds coach Bielsa continues Italy tour at Venezia vs Bologna",
-   "link": "https://football-italia.net/bielsa-continues-italy-tour-venezia-vs-bologna/",
-   "snippet": "Marcelo Bielsa was in the stands at the Stadio Pier Luigi Penzo for Venezia vs....",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-11-27T21:06:43.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "819d18c0ea02",
-   "title": "Football Daily",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pqb0nm",
-   "snippet": "Everton welcome Liverpool in the 249th derby and Steven Gerrard gives his thoughts.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-27T20:47:00.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "21ab95e48ced",
-   "title": "Milan renew interest in Fenerbahçe’s English full-back Brown",
-   "link": "https://football-italia.net/milan-renew-interest-in-fenerbahce-brown/",
-   "snippet": "Milan have rekindled their interest in Fenerbahçe left-back Archie Brown as they consider their options...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-11-27T20:38:00.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
-  },
-  {
-   "id": "bf56eaf260c8",
-   "title": "Raimondo makes speedy recovery ahead of Frosinone vs. Parma",
-   "link": "https://football-italia.net/raimondo-makes-speedy-recovery-frosinone/",
-   "snippet": "Antonio Raimondo has returned from injury well ahead of schedule and is in Frosinone’s squad...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-11-27T20:10:00.000Z",
-   "firstSeen": "2026-11-28T00:47:36.684Z"
   }
  ]
 }
