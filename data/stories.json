@@ -1,6 +1,61 @@
 {
  "stories": [
   {
+   "id": "1eff3b1f3574",
+   "title": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
+   "link": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo",
+   "snippet": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-06T00:41:29.000Z",
+   "firstSeen": "2026-12-06T04:40:16.034Z"
+  },
+  {
+   "id": "b211d048c9ea",
+   "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo",
+   "snippet": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-05T23:55:17.000Z",
+   "firstSeen": "2026-12-06T04:40:16.034Z"
+  },
+  {
+   "id": "0612b0ea87a2",
+   "title": "How Villa's young subs turned Palace game around",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cr868ye3vnqjo",
+   "snippet": "Match of the Day's Jermain Defoe and Joe Hart discuss the contrasting emotions for Crystal Palace and Aston Villa after their thrilling 3-3 draw at Villa Park",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-05T23:55:12.000Z",
+   "firstSeen": "2026-12-06T04:40:16.034Z"
+  },
+  {
+   "id": "e571e187e689",
+   "title": "'Main man' Calvert-Lewin finding his 'sweet spot'",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmvg21042n2qo",
+   "snippet": "Match of the Day's Jermain Defoe discusses the resurgence of Dominic Calvert-Lewin after the Leeds United striker scored twice in his side's 2-1 win over Ipswich Town.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-05T23:54:53.000Z",
+   "firstSeen": "2026-12-06T04:40:16.034Z"
+  },
+  {
+   "id": "6942fc92e172",
+   "title": "The lowest-quality title race in years? Man City and Co stumble again",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro",
+   "snippet": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-05T23:50:16.000Z",
+   "firstSeen": "2026-12-06T04:40:16.034Z"
+  },
+  {
    "id": "10541abcc22d",
    "title": "'No other team has our spirit' - Andrews on Man City draw",
    "link": "https://www.bbc.co.uk/sport/football/videos/cwj05nlp0nvvo",
@@ -144,6 +199,17 @@
    "firstSeen": "2026-12-05T23:34:15.649Z"
   },
   {
+   "id": "aef3ea79a051",
+   "title": "Euro latest: Gordon scores and Raphinha brings up 100th Barcelona goal in win",
+   "link": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-12-05T22:35:00.000Z",
+   "firstSeen": "2026-12-06T04:40:16.034Z"
+  },
+  {
    "id": "6ae242aedcaf",
    "title": "Allegri: ‘Nobody expected Napoli defeat to Lecce, fire blanks too many times’",
    "link": "https://football-italia.net/allegri-nobody-expected-napoli-defeat-lecce/",
@@ -230,6 +296,17 @@
    "section": "premier-league",
    "published": "2026-12-05T21:58:18.000Z",
    "firstSeen": "2026-12-05T23:34:15.649Z"
+  },
+  {
+   "id": "581cdb6bfaf8",
+   "title": "Premier League top scorers 2026-27: who is leading race for the golden boot?",
+   "link": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
+   "snippet": "Find out which of the English top-flight’s sharp shooters are firing their way up the goalscoring charts",
+   "source": "The Guardian",
+   "sourceId": "guardian-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-05T21:58:11.000Z",
+   "firstSeen": "2026-12-06T04:40:16.034Z"
   },
   {
    "id": "b6f0e578dd86",
@@ -8326,39 +8403,6 @@
    "section": "premier-league",
    "published": "2026-11-29T06:25:57.000Z",
    "firstSeen": "2026-11-29T14:41:11.744Z"
-  },
-  {
-   "id": "4daac49135ef",
-   "title": "Will Wilkinson's story lead to a sixth World Cup?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o",
-   "snippet": "The remarkable story of Rhian Wilkinson, the Wales head coach who is hoping to lead the land of her mother to a first Women's World Cup.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-11-29T04:32:31.000Z",
-   "firstSeen": "2026-11-29T14:41:11.744Z"
-  },
-  {
-   "id": "d85d8725fde3",
-   "title": "What Farke is doing right at Leeds United",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o",
-   "snippet": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-29T00:02:04.000Z",
-   "firstSeen": "2026-11-29T04:21:43.714Z"
-  },
-  {
-   "id": "fec44b338c7c",
-   "title": "How 'clever' Damsgaard picked apart Man Utd",
-   "link": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo",
-   "snippet": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-11-29T00:02:01.000Z",
-   "firstSeen": "2026-11-29T04:21:43.714Z"
   }
  ]
 }
