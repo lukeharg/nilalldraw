@@ -1,6 +1,182 @@
 {
  "stories": [
   {
+   "id": "28802d814204",
+   "title": "Premier League: 10 things to look out for this weekend",
+   "link": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
+   "snippet": "Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa It might be instructive to hear the views of Newcastle’s away fans on the proposal to leave St James’ Park. Brentford left…",
+   "source": "The Guardian",
+   "sourceId": "guardian-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-18T00:01:51.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "e4fee439b4c4",
+   "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
+   "link": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+   "snippet": "The top stories and transfer rumours from Friday's newspapers...",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-12-17T23:52:00.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "4350e9fdf90a",
+   "title": "Vrancken's Hearts keep believing to secure landmark win",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o",
+   "snippet": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-17T23:14:55.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "965e462f452a",
+   "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo",
+   "snippet": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-17T23:09:32.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "f8458704f299",
+   "title": "Milan target Endrick bold statement: ‘I want to leave Real Madrid’",
+   "link": "https://football-italia.net/milan-target-endrick-want-to-leave-real-madrid/",
+   "snippet": "Endrick has sent out a clear message after Jose Mourinho tried to block his potential...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-12-17T22:53:43.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "d08ea5e91c15",
+   "title": "Sarri: ‘I listen to Atalanta players more’ after difficult start to season",
+   "link": "https://football-italia.net/sarri-i-listen-to-atalanta-players-more-now/",
+   "snippet": "Maurizio Sarri reveals what he found ‘disturbing’ about Atalanta’s 4-0 Conference League win over Mjallby,...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-12-17T22:40:30.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "d9df4f9c2b5e",
+   "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o",
+   "snippet": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-17T22:30:26.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "2d32006e8bb0",
+   "title": "Hearts win at Pafos to progress to Conference League play-offs",
+   "link": "https://www.skysports.com/football/pafos-vs-hearts/report/577988",
+   "snippet": "A dominant Hearts side qualified for the Conference League play-offs with a 2-0 victory over Pafos in Cyprus.",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-12-17T22:30:00.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "ada542700aef",
+   "title": "Ederson reveals Atalanta penalty debate with Rowe and Sarri",
+   "link": "https://football-italia.net/ederson-reveals-atalanta-penalty-debate-rowe/",
+   "snippet": "Ederson reveals what happened in that Atalanta penalty confusion when Maurizio Sarri ordered Jonathan Rowe...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-12-17T22:24:48.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "47f3225b51bf",
+   "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+   "link": "https://www.skysports.com/football/news/12040/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
+   "snippet": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-12-17T22:21:00.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "b7f50ac64a5d",
+   "title": "Cardinale ’emotionally involved’ with Milan, replies to Mourinho and wants big 2027 success",
+   "link": "https://football-italia.net/cardinale-emotionally-involved-milan-mourinho/",
+   "snippet": "Gerry Cardinale has ‘fallen in love’ with Milan for the first time in his career,...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-12-17T22:04:40.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "7448967dae0c",
+   "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
+   "link": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
+   "snippet": "The neutral was left disappointed as Everton breezed into the Carabao Cup semi-finals at the expense of the League Two side Fleetwood. It was professionalism personified from the Premier League side as they ensured there would be no repeat…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-12-17T21:57:43.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "c7eb6191a7f3",
+   "title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
+   "link": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
+   "snippet": "Thierno Barry scored twice as Everton cruised to a 4-0 win at Fleetwood Town to set up a Carabao Cup semi-final tie with holders Manchester City.",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-12-17T21:55:00.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "ceeb4631de5d",
+   "title": "UECL | Atalanta 4-0 Mjallby: Conference League mission accomplished",
+   "link": "https://football-italia.net/uecl-atalanta-3-0-mjallby-conference-league/",
+   "snippet": "Atalanta made short work of Mjallby with Gianluca Scamacca, Lazar Samardzic and an Ederson penalty...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2026-12-17T21:54:14.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "f28ee99a1658",
+   "title": "Brighton into Conference League last 16 after draw at Panathinaikos",
+   "link": "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/report/577989",
+   "snippet": "Brighton made it to the Conference League last 16 after a 1-1 draw at Panathinaikos.",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-12-17T21:30:00.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
+   "id": "95402bf140fb",
+   "title": "Former Spartans manager charged over alleged sexual offences",
+   "link": "https://www.bbc.co.uk/news/articles/cmewvv8eq9w7o",
+   "snippet": "Dougie Samuel left his role at Edinburgh-based club Spartans in September following \"allegations of misconduct\".",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-17T21:29:23.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
+  },
+  {
    "id": "9981d90312e6",
    "title": "Man Utd target defender Simakan - Friday's gossip",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o",
@@ -1198,6 +1374,17 @@
    "section": "world",
    "published": "2026-12-16T22:00:00.000Z",
    "firstSeen": "2026-12-17T03:46:23.446Z"
+  },
+  {
+   "id": "9e457eae6be0",
+   "title": "Brighton latest: Hurzeler delighted as they ‘finish the job’ in Conference League",
+   "link": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-12-16T22:00:00.000Z",
+   "firstSeen": "2026-12-18T02:59:58.407Z"
   },
   {
    "id": "ca31cc8442fb",
@@ -7347,204 +7534,6 @@
    "section": "world",
    "published": "2026-12-11T06:00:00.000Z",
    "firstSeen": "2026-12-11T22:35:27.934Z"
-  },
-  {
-   "id": "1eb4bcac31b8",
-   "title": "Professional footballers face 'double the risk' of motor neurone disease",
-   "link": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o",
-   "snippet": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-12-11T00:18:04.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "8a36c7d68bb9",
-   "title": "Premier League: 10 things to look out for this weekend",
-   "link": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
-   "snippet": "Andoni Iraola is searching for Liverpool’s spark, Newcastle are at a crossroads and Sunderland want revenge on Forest In previous years Fulham could rely on Harry Wilson to take down Brentford. But Wilson left last summer and Álvaro…",
-   "source": "The Guardian",
-   "sourceId": "guardian-premier-league",
-   "section": "premier-league",
-   "published": "2026-12-11T00:01:41.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "77cdab72ab41",
-   "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o",
-   "snippet": "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-12-10T23:55:41.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "c2d48c063a1d",
-   "title": "'Non-negotiable' - Frank rules out January Palace exit for Mateta",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo",
-   "snippet": "Crystal Palace manager Thomas Frank has given a guarantee that striker Jean-Philippe Mateta will not leave the club in January.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-12-10T23:39:26.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "33b7fbb57b55",
-   "title": "Conference League table: Atalanta secure at least play-off spot, need victory for top 8",
-   "link": "https://football-italia.net/conference-league-table-atalanta-play-off-spot/",
-   "snippet": "Atalanta have climbed into sixth place in the Conference League table, and a victory against...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-10T22:59:10.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "91597b56ca7c",
-   "title": "Europa League: Bournemouth stunned by Viktoria Plzen, Juventus go top",
-   "link": "https://www.theguardian.com/football/2026/dec/10/europa-league-roundup-celtic-omonia-jagiellonia-crystal-palace-bournemouth-viktoria-brighton-monaco",
-   "snippet": "Cherries lose 100% record; Juve rout Hapoel Be’er Sheva Celtic come back to beat Omonia; Palace draw in Poland Eli Junior Kroupi scored his first goal of the season but Bournemouth suffered their first Europa League defeat as they lost 3-2…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-12-10T22:50:58.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "7e5b10ed062e",
-   "title": "Europa League: Juventus new leaders, Milan closing on top 8",
-   "link": "https://football-italia.net/europa-league-juventus-new-leaders-milan-top/",
-   "snippet": "Juventus are the new Europa League leaders on 16 points and guaranteed progress to at...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-10T22:44:31.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "b539741886c7",
-   "title": "Amorim: ‘Milan feel more confident now, Camarda needs to enjoy moment’",
-   "link": "https://football-italia.net/amorim-milan-feel-more-confident-now-camarda/",
-   "snippet": "Ruben Amorim notes the biggest difference at Milan now is players who ‘feel confident and...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-10T22:39:06.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "3e62eaa7f92a",
-   "title": "Chelsea in race for Nusa - Friday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo",
-   "snippet": "Chelsea are keen on Antonio Nusa but RB Leipzig do not plan to sell the winger, Richarlison would welcome switching Tottenham for Manchester United, Liverpool open talks for Monaco midfielder Lamine Camara, plus more.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-12-10T22:25:55.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "e6223947cad1",
-   "title": "Camarda: ‘My first Milan goal a childhood dream come true, impossible to sleep’",
-   "link": "https://football-italia.net/camarda-my-first-milan-goal-a-childhood-dream/",
-   "snippet": "Francesco Camarda admits scoring his first goal for Milan ‘is a dream I have had...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-10T22:16:26.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "37dba811d2ac",
-   "title": "Hürzeler admits Brighton ‘threw the win away’ after Diop double rescues Monaco",
-   "link": "https://www.theguardian.com/football/2026/dec/10/brighton-monaco-conference-league-match-report",
-   "snippet": "Our time is now,” was the message that greeted the Brighton supporters on giant screens as they arrived for a top-of-the table encounter. The pre-match video featured a fired-up Fatboy Slim speaking over a stirring montage that climaxed…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-12-10T22:13:24.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "cd08b973be01",
-   "title": "Will Celtic take Europa League chance after another late winner?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo",
-   "snippet": "After another dramatic Europa League away win, Celtic give themselves a chance to progress - but will they take it?",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-12-10T22:11:50.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "f3aeb98e1bc2",
-   "title": "Euro Leagues",
-   "link": "https://www.bbc.co.uk/sounds/play/p0psmmgc",
-   "snippet": "Why are Premier League teams struggling in this season’s Champions League?",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-12-10T22:08:00.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "3916c1640287",
-   "title": "Brighton slip to Monaco draw after 85 seconds of madness",
-   "link": "https://www.skysports.com/football/brighton-and-hove-albion-vs-monaco/report/577959",
-   "snippet": "Brighton let a two-goal lead slip as substitute Edan Diop inspired Monaco to an incredible 2-2 draw at the Amex.",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-12-10T22:00:00.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "b345700a3782",
-   "title": "Plzen stun Bournemouth in thriller",
-   "link": "https://www.skysports.com/football/bournemouth-vs-fc-viktoria-plzen/report/577836",
-   "snippet": "Bournemouth surrendered the lead twice as Europa League visitors Viktoria Plzen came from behind to win 3-2.",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-12-10T22:00:00.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "bc94eb783eab",
-   "title": "Sunderland’s special San Siro night turns sour in first half against Milan",
-   "link": "https://www.theguardian.com/football/2026/dec/10/milan-sunderland-europa-league-match-report",
-   "snippet": "The evening mist enveloping Milan was really quite light but Sunderland could have been forgiven for believing they were trapped in the worst sort of impenetrable freezing fog. Régis Le Bris’s players had been looking forward to this…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-12-10T21:59:34.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "59f1581cc5f7",
-   "title": "UEL | Milan 3-0 Sunderland: Historic Camarda crushes Mackems",
-   "link": "https://football-italia.net/uel-milan-3-0-sunderland-historic-camarda/",
-   "snippet": "Milan made short work of Sunderland to revive their Europa League ambitions, with a Goncalo...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-10T21:55:04.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
-  },
-  {
-   "id": "badefba58581",
-   "title": "Juventus forward Kolo Muani: ‘I made a big mistake’ against Como",
-   "link": "https://football-italia.net/juventus-forward-kolo-muani-i-made-big-mistake/",
-   "snippet": "Jeff Ekhator and Randal Kolo Muani both spoke after scoring twice each in Juventus’ 5-1...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-10T21:50:04.000Z",
-   "firstSeen": "2026-12-11T04:56:14.977Z"
   }
  ]
 }
