@@ -1,6 +1,39 @@
 {
  "stories": [
   {
+   "id": "b5a7d6407a5c",
+   "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
+   "snippet": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-22T00:07:19.000Z",
+   "firstSeen": "2026-12-22T04:42:17.067Z"
+  },
+  {
+   "id": "5dc5b1be79c9",
+   "title": "One rushed and one overturned - Aston Villa's red card chaos",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo",
+   "snippet": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-22T00:06:14.000Z",
+   "firstSeen": "2026-12-22T04:42:17.067Z"
+  },
+  {
+   "id": "a7398b51ab84",
+   "title": "Who has made Troy's Premier League team of the week?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo",
+   "snippet": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-21T23:59:48.000Z",
+   "firstSeen": "2026-12-22T04:42:17.067Z"
+  },
+  {
    "id": "5697e0bcd3d4",
    "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
    "link": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo",
@@ -76,6 +109,17 @@
    "section": "world",
    "published": "2026-12-21T22:30:00.000Z",
    "firstSeen": "2026-12-21T23:53:11.891Z"
+  },
+  {
+   "id": "bbd10aeeae25",
+   "title": "Papers: Man Utd set to revive interest in Premier League defender",
+   "link": "https://www.skysports.com/football/news/12040/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
+   "snippet": "The top stories and transfer rumours from Tuesday's newspapers...",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-12-21T22:30:00.000Z",
+   "firstSeen": "2026-12-22T04:42:17.067Z"
   },
   {
    "id": "7857fe629c8a",
