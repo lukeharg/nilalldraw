@@ -1,6 +1,17 @@
 {
  "stories": [
   {
+   "id": "8cc434179f6b",
+   "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo",
+   "snippet": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-24T23:02:45.000Z",
+   "firstSeen": "2026-12-25T03:43:16.287Z"
+  },
+  {
    "id": "0121fcfb8779",
    "title": "Premier League: 10 things to look out for this weekend",
    "link": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
@@ -7798,116 +7809,6 @@
    "section": "world",
    "published": "2026-12-18T06:00:00.000Z",
    "firstSeen": "2026-12-18T11:43:11.587Z"
-  },
-  {
-   "id": "28802d814204",
-   "title": "Premier League: 10 things to look out for this weekend",
-   "link": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
-   "snippet": "Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa It might be instructive to hear the views of Newcastle’s away fans on the proposal to leave St James’ Park. Brentford left…",
-   "source": "The Guardian",
-   "sourceId": "guardian-premier-league",
-   "section": "premier-league",
-   "published": "2026-12-18T00:01:51.000Z",
-   "firstSeen": "2026-12-18T02:59:58.407Z"
-  },
-  {
-   "id": "e4fee439b4c4",
-   "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
-   "link": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
-   "snippet": "The top stories and transfer rumours from Friday's newspapers...",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-12-17T23:52:00.000Z",
-   "firstSeen": "2026-12-18T02:59:58.407Z"
-  },
-  {
-   "id": "4350e9fdf90a",
-   "title": "Vrancken's Hearts keep believing to secure landmark win",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o",
-   "snippet": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-12-17T23:14:55.000Z",
-   "firstSeen": "2026-12-18T02:59:58.407Z"
-  },
-  {
-   "id": "965e462f452a",
-   "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo",
-   "snippet": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-12-17T23:09:32.000Z",
-   "firstSeen": "2026-12-18T02:59:58.407Z"
-  },
-  {
-   "id": "f8458704f299",
-   "title": "Milan target Endrick bold statement: ‘I want to leave Real Madrid’",
-   "link": "https://football-italia.net/milan-target-endrick-want-to-leave-real-madrid/",
-   "snippet": "Endrick has sent out a clear message after Jose Mourinho tried to block his potential...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-17T22:53:43.000Z",
-   "firstSeen": "2026-12-18T02:59:58.407Z"
-  },
-  {
-   "id": "d08ea5e91c15",
-   "title": "Sarri: ‘I listen to Atalanta players more’ after difficult start to season",
-   "link": "https://football-italia.net/sarri-i-listen-to-atalanta-players-more-now/",
-   "snippet": "Maurizio Sarri reveals what he found ‘disturbing’ about Atalanta’s 4-0 Conference League win over Mjallby,...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-17T22:40:30.000Z",
-   "firstSeen": "2026-12-18T02:59:58.407Z"
-  },
-  {
-   "id": "d9df4f9c2b5e",
-   "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o",
-   "snippet": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-12-17T22:30:26.000Z",
-   "firstSeen": "2026-12-18T02:59:58.407Z"
-  },
-  {
-   "id": "2d32006e8bb0",
-   "title": "Hearts win at Pafos to progress to Conference League play-offs",
-   "link": "https://www.skysports.com/football/pafos-vs-hearts/report/577988",
-   "snippet": "A dominant Hearts side qualified for the Conference League play-offs with a 2-0 victory over Pafos in Cyprus.",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-12-17T22:30:00.000Z",
-   "firstSeen": "2026-12-18T02:59:58.407Z"
-  },
-  {
-   "id": "ada542700aef",
-   "title": "Ederson reveals Atalanta penalty debate with Rowe and Sarri",
-   "link": "https://football-italia.net/ederson-reveals-atalanta-penalty-debate-rowe/",
-   "snippet": "Ederson reveals what happened in that Atalanta penalty confusion when Maurizio Sarri ordered Jonathan Rowe...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-17T22:24:48.000Z",
-   "firstSeen": "2026-12-18T02:59:58.407Z"
-  },
-  {
-   "id": "47f3225b51bf",
-   "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
-   "link": "https://www.skysports.com/football/news/12040/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
-   "snippet": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-12-17T22:21:00.000Z",
-   "firstSeen": "2026-12-18T02:59:58.407Z"
   }
  ]
 }
