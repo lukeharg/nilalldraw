@@ -1,6 +1,28 @@
 {
  "stories": [
   {
+   "id": "d605eaa52541",
+   "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+   "link": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+   "snippet": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-12-25T22:30:05.000Z",
+   "firstSeen": "2026-12-26T03:41:06.041Z"
+  },
+  {
+   "id": "ec79a6e10968",
+   "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+   "link": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+   "snippet": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-12-25T22:30:04.000Z",
+   "firstSeen": "2026-12-26T03:41:06.041Z"
+  },
+  {
    "id": "454aea5861aa",
    "title": "Serie A stars out of contract in 2027: From Çalhanoğlu to De Bruyne",
    "link": "https://football-italia.net/serie-a-stars-out-of-contract-in-2027/",
@@ -7039,39 +7061,6 @@
    "section": "world",
    "published": "2026-12-19T04:21:53.000Z",
    "firstSeen": "2026-12-19T11:10:52.401Z"
-  },
-  {
-   "id": "6cd3e038e708",
-   "title": "MLS Cup: Vancouver Whitecaps v New England Revolution – live",
-   "link": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score",
-   "snippet": "How young defenders and wide areas will define MLS Cup In Vancouver, history honored – and hopefully continued Kick off is 9pm ET/2am GMT at BC Place | Mail Beau After a solid rendition of the US anthem met with a tepid reception in…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-12-19T02:49:21.000Z",
-   "firstSeen": "2026-12-19T02:56:21.714Z"
-  },
-  {
-   "id": "65e5740dd3c5",
-   "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
-   "link": "https://www.skysports.com/football/news/12040/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
-   "snippet": "The top stories and transfer rumours from Saturday's newspapers...",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-12-18T23:18:00.000Z",
-   "firstSeen": "2026-12-19T02:56:21.714Z"
-  },
-  {
-   "id": "66bc66cf2904",
-   "title": "Chivu: ‘Criticism is part of football, Lazio are the favourites right now’",
-   "link": "https://football-italia.net/chivu-lazio-are-the-favourites-right-now/",
-   "snippet": "Cristian Chivu says that criticism is part of life for a head coach of a...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-18T22:42:47.000Z",
-   "firstSeen": "2026-12-19T02:56:21.714Z"
   }
  ]
 }
