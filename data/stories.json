@@ -1,6 +1,138 @@
 {
  "stories": [
   {
+   "id": "d09c82d27452",
+   "title": "Who has made Troy's Premier League team of the week?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko",
+   "snippet": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-27T23:56:04.000Z",
+   "firstSeen": "2026-12-28T03:44:46.935Z"
+  },
+  {
+   "id": "9637c7acc424",
+   "title": "Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
+   "link": "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football",
+   "snippet": "Coach was contracted until after now-postponed Asian Cup Socceroos next play in March; World Cup qualifying starts in September Socceroos coach Tony Popovic has quit to take up a job in club football, leaving Football Australia scrambling…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-12-27T23:24:49.000Z",
+   "firstSeen": "2026-12-28T03:44:46.935Z"
+  },
+  {
+   "id": "54a2cc72f466",
+   "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
+   "snippet": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-27T23:21:56.000Z",
+   "firstSeen": "2026-12-28T03:44:46.935Z"
+  },
+  {
+   "id": "6b1ac180202a",
+   "title": "How Rashford gave Man Utd something different in number nine role",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o",
+   "snippet": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-27T23:21:05.000Z",
+   "firstSeen": "2026-12-28T03:44:46.935Z"
+  },
+  {
+   "id": "89c548a4b316",
+   "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro",
+   "snippet": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-27T23:01:46.000Z",
+   "firstSeen": "2026-12-28T03:44:46.935Z"
+  },
+  {
+   "id": "7c1098e34ea8",
+   "title": "Should Arsenal's goal have been ruled out for handball?",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo",
+   "snippet": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-27T23:01:18.000Z",
+   "firstSeen": "2026-12-28T03:44:46.935Z"
+  },
+  {
+   "id": "0ee1a35a19f5",
+   "title": "Dowman may prove answer to Arteta’s problems but Carragher’s canteen warning rings true | Ed Aarons",
+   "link": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
+   "snippet": "Teenager could not take his chance against Crystal Palace with the champions needing to find inspiration Never one to leave a stone unturned after celebrating his seventh anniversary in charge, Mikel Arteta has spent the last couple of…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-12-27T22:44:30.000Z",
+   "firstSeen": "2026-12-28T03:44:46.935Z"
+  },
+  {
+   "id": "6ad17d8488de",
+   "title": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+   "link": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+   "snippet": "‘We didn’t defend well enough and they scored’ Frank hits out over Havertz’s controversial opener Mikel Arteta said that Arsenal only had themselves to blame after failing to see out victory against relegation-threatened Crystal Palace,…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-12-27T22:43:46.000Z",
+   "firstSeen": "2026-12-28T03:44:46.935Z"
+  },
+  {
+   "id": "7b2506d859e7",
+   "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
+   "link": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
+   "snippet": "The top stories and transfer rumours from Monday's newspapers...",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-12-27T22:00:00.000Z",
+   "firstSeen": "2026-12-28T03:44:46.935Z"
+  },
+  {
+   "id": "99e0c76bf23d",
+   "title": "Keane: 'Complacent' Arsenal slacking and giving teams hope",
+   "link": "https://www.skysports.com/football/news/12040/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
+   "snippet": "Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Crystal Palace.",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-12-27T22:00:00.000Z",
+   "firstSeen": "2026-12-28T03:44:46.935Z"
+  },
+  {
+   "id": "8a07478a3d11",
+   "title": "Arsenal goal was handball - Frank",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o",
+   "snippet": "Crystal Palace head coach Thomas Frank says it was \"clear\" Arsenal's goal came after a handball and is pleased after side fought back to claim a draw at Selhurst Park.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-27T21:50:12.000Z",
+   "firstSeen": "2026-12-28T03:44:46.935Z"
+  },
+  {
+   "id": "7206bc1ff885",
+   "title": "Arteta unhappy with 'messy' Arsenal performance",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo",
+   "snippet": "Arsenal head coach Mikel Arteta says he is unhappy with the \"messy\" performance of his side as they drew 1-1 with Crystal Palace at Selhurst Park.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-27T21:50:09.000Z",
+   "firstSeen": "2026-12-28T03:44:46.935Z"
+  },
+  {
    "id": "31a0af5c27b3",
    "title": "Crystal Palace 1-1 Arsenal: Premier League – as it happened",
    "link": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
@@ -122,6 +254,17 @@
    "firstSeen": "2026-12-27T21:39:13.673Z"
   },
   {
+   "id": "581cdb6bfaf8",
+   "title": "Premier League top scorers 2026-27: who is leading race for the golden boot?",
+   "link": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
+   "snippet": "Find out which of the English top-flight’s sharp shooters are firing their way up the goalscoring charts",
+   "source": "The Guardian",
+   "sourceId": "guardian-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-27T20:59:35.000Z",
+   "firstSeen": "2026-12-28T03:44:46.935Z"
+  },
+  {
    "id": "ec1ea933682b",
    "title": "Inter weigh up Donnarumma move - Monday's gossip",
    "link": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no",
@@ -131,6 +274,17 @@
    "section": "world",
    "published": "2026-12-27T20:48:13.000Z",
    "firstSeen": "2026-12-27T21:39:13.673Z"
+  },
+  {
+   "id": "29dc4bff9be6",
+   "title": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
+   "link": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
+   "snippet": "‘He is a special player and I am happy to have him here’ Rashford scored in United’s win over Nottingham Forest Mauricio Pochettino has labelled Marcus Rashford a “special player” and expressed his hope that he will remain at Manchester…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2026-12-27T20:35:27.000Z",
+   "firstSeen": "2026-12-28T03:44:46.935Z"
   },
   {
    "id": "d99e2342528e",
@@ -6126,160 +6280,6 @@
    "section": "world",
    "published": "2026-12-21T04:24:23.000Z",
    "firstSeen": "2026-12-21T23:53:11.891Z"
-  },
-  {
-   "id": "3087846ed781",
-   "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo",
-   "snippet": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in…",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-12-21T00:00:44.000Z",
-   "firstSeen": "2026-12-21T02:57:20.699Z"
-  },
-  {
-   "id": "9675b66f69e1",
-   "title": "Football Daily",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m0035lxg",
-   "snippet": "But did this game show why they won’t be there for long? Nedum Onuoha joins Rick & Lloyd.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-12-21T00:00:00.000Z",
-   "firstSeen": "2026-12-21T13:43:21.820Z"
-  },
-  {
-   "id": "85d347c2af9d",
-   "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
-   "link": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
-   "snippet": "Frenchman now on 25 goals for season as Real Madrid win Freiburg go second in Germany; Napoli left frustrated Real Madrid ⁠kept the gap to the La Liga leaders, Barcelona, ⁠to eight ⁠points ​heading into the winter break after Kylian…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-12-20T23:51:31.000Z",
-   "firstSeen": "2026-12-21T02:57:20.699Z"
-  },
-  {
-   "id": "1b70ed66062c",
-   "title": "Man Utd players need to acknowledge relegation battle - Rooney",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do",
-   "snippet": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at…",
-   "source": "BBC Sport",
-   "sourceId": "bbc-premier-league",
-   "section": "premier-league",
-   "published": "2026-12-20T23:17:20.000Z",
-   "firstSeen": "2026-12-21T02:57:20.699Z"
-  },
-  {
-   "id": "57c39f79af60",
-   "title": "Sarri: ‘Atalanta showed determination and Krstovic is a devil’ after 2-2 with Napoli",
-   "link": "https://football-italia.net/sarri-atalanta-determination-krstovic-devil/",
-   "snippet": "Maurizio Sarri appreciated the ‘determination’ shown by Atalanta to fight back twice in a 2-2...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-20T22:58:38.000Z",
-   "firstSeen": "2026-12-21T02:57:20.699Z"
-  },
-  {
-   "id": "9c051f6a3f2d",
-   "title": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
-   "link": "https://www.skysports.com/football/news/12040/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
-   "snippet": "The top stories and transfer rumours from Monday's newspapers...",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-12-20T22:45:00.000Z",
-   "firstSeen": "2026-12-21T02:57:20.699Z"
-  },
-  {
-   "id": "b3defbe055b8",
-   "title": "Napoli President De Laurentiis hurls insults at Lang, Marin and Ferrara",
-   "link": "https://football-italia.net/napoli-de-laurentiis-insults-lang-marin-ferra/",
-   "snippet": "Napoli President Aurelio De Laurentiis called DAZN Italia live to further attack Noa Lang, Rafa...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-20T22:38:32.000Z",
-   "firstSeen": "2026-12-21T02:57:20.699Z"
-  },
-  {
-   "id": "0cded7b10158",
-   "title": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
-   "link": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
-   "snippet": "Chelsea not ready to end winger’s troubled loan spell Emery expected to keep leaving Argentinian out of squad Chelsea have no plans to help Alejandro Garnacho out of his Aston Villa misery during the mid-season transfer window, with Xabi…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-12-20T22:30:17.000Z",
-   "firstSeen": "2026-12-21T02:57:20.699Z"
-  },
-  {
-   "id": "a8c80f312666",
-   "title": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go",
-   "snippet": "Manchester City's Beth Mead and Arsenal's Alessia Russo are among the goalscorers in matchweek 13, as the Women's Super League signs off for the winter break.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-12-20T22:21:59.000Z",
-   "firstSeen": "2026-12-21T13:43:21.820Z"
-  },
-  {
-   "id": "23d076120802",
-   "title": "State of play as European football enters winter break",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o",
-   "snippet": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-12-20T22:18:55.000Z",
-   "firstSeen": "2026-12-21T02:57:20.699Z"
-  },
-  {
-   "id": "65c4ca507b9f",
-   "title": "Bizarre Napoli scenes as President insults players, then calls in live to confirm Allegri",
-   "link": "https://football-italia.net/napoli-president-insults-players-live-allegri/",
-   "snippet": "Max Allegri responded in real time to an extraordinary Aurelio De Laurentiis message throwing two...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-20T22:16:27.000Z",
-   "firstSeen": "2026-12-21T02:57:20.699Z"
-  },
-  {
-   "id": "ca2690a9aa2c",
-   "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
-   "link": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
-   "snippet": "Manchester United repeatedly cut through the heart of the champions as Mikel Arteta’s defence and midfield malfunctioned This was a strange game between two strange teams. Then again, we are now at the midwinter point of a genuinely…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-12-20T22:10:03.000Z",
-   "firstSeen": "2026-12-21T02:57:20.699Z"
-  },
-  {
-   "id": "d1c91fd95c1a",
-   "title": "Writing on the wall for Allegri after latest Napoli setback: The disappointing numbers",
-   "link": "https://football-italia.net/writing-on-wall-allegri-latest-napoli-setback/",
-   "snippet": "It isn’t a pretty picture for Massimiliano Allegri at Napoli, who is still closer to...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-20T21:46:53.000Z",
-   "firstSeen": "2026-12-21T02:57:20.699Z"
-  },
-  {
-   "id": "0357dcfe7cf0",
-   "title": "Serie A | Atalanta 2-2 Napoli: Partenopei twice pegged back in thrilling draw",
-   "link": "https://football-italia.net/serie-a-atalanta-2-2-napoli-thrilling-draw/",
-   "snippet": "Atalanta fought back twice from Rasmus Hojlund and Scott McTominay goals to hold Napoli to...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-20T21:40:50.000Z",
-   "firstSeen": "2026-12-21T02:57:20.699Z"
   }
  ]
 }
