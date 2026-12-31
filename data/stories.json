@@ -1,6 +1,61 @@
 {
  "stories": [
   {
+   "id": "53dccf81a967",
+   "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo",
+   "snippet": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-31T00:58:09.000Z",
+   "firstSeen": "2026-12-31T04:08:21.447Z"
+  },
+  {
+   "id": "2caa6a6cd473",
+   "title": "Who has made Troy's Premier League team of the week?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo",
+   "snippet": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-31T00:09:06.000Z",
+   "firstSeen": "2026-12-31T04:08:21.447Z"
+  },
+  {
+   "id": "ade26e4f6c98",
+   "title": "Why Man Utd's January agenda hangs on Rashford's future",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
+   "snippet": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-31T00:08:49.000Z",
+   "firstSeen": "2026-12-31T04:08:21.447Z"
+  },
+  {
+   "id": "6b5282cc514e",
+   "title": "Coventry can't afford defensive errors - Warnock",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo",
+   "snippet": "Match of the Day pundit Stephen Warnock highlights \"error after error\" in the Coventry City defence as Frank Lampard's side suffer a 3-1 home defeat to Brentford in the Premier League.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-31T00:08:36.000Z",
+   "firstSeen": "2026-12-31T04:08:21.447Z"
+  },
+  {
+   "id": "8e0ced9457c8",
+   "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo",
+   "snippet": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-31T00:06:24.000Z",
+   "firstSeen": "2026-12-31T04:08:21.447Z"
+  },
+  {
    "id": "680376aacef9",
    "title": "Match of the Day: Premier League highlights",
    "link": "https://www.bbc.co.uk/iplayer/episode/m0035zxm",
@@ -10,6 +65,61 @@
    "section": "world",
    "published": "2026-12-31T00:06:04.000Z",
    "firstSeen": "2026-12-30T23:42:42.717Z"
+  },
+  {
+   "id": "e0e1eca908b3",
+   "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o",
+   "snippet": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park…",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-30T23:59:26.000Z",
+   "firstSeen": "2026-12-31T04:08:21.447Z"
+  },
+  {
+   "id": "a973fe67c0ba",
+   "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo",
+   "snippet": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-30T23:56:42.000Z",
+   "firstSeen": "2026-12-31T04:08:21.447Z"
+  },
+  {
+   "id": "818c8eb72f9e",
+   "title": "Man Utd starting to play like a Pochettino team - Hart",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo",
+   "snippet": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-30T23:56:18.000Z",
+   "firstSeen": "2026-12-31T04:08:21.447Z"
+  },
+  {
+   "id": "97f4fac00f1c",
+   "title": "How Arsenal keep finding different ways to win",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo",
+   "snippet": "Match of the Day pundit Stephen Warnock breaks down how Arsenal keep finding different ways to win in the Premier League, including in their 2-1 victory over Fulham at Craven Cottage.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-30T23:55:58.000Z",
+   "firstSeen": "2026-12-31T04:08:21.447Z"
+  },
+  {
+   "id": "ea0fafdb2ffb",
+   "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo",
+   "snippet": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-30T23:45:38.000Z",
+   "firstSeen": "2026-12-31T04:08:21.447Z"
   },
   {
    "id": "edd9a5fd38e5",
@@ -32,6 +142,17 @@
    "section": "premier-league",
    "published": "2026-12-30T23:32:50.000Z",
    "firstSeen": "2026-12-30T23:42:42.717Z"
+  },
+  {
+   "id": "af4e32c7ae19",
+   "title": "Man Utd beat Sunderland for back-to-back wins",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pwqjvv",
+   "snippet": "Arsenal go six points clear & Liverpool produce stunning comeback",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2026-12-30T23:23:00.000Z",
+   "firstSeen": "2026-12-31T04:08:21.447Z"
   },
   {
    "id": "05ac80cbab1a",
@@ -1319,6 +1440,17 @@
    "section": "premier-league",
    "published": "2026-12-29T23:02:12.000Z",
    "firstSeen": "2026-12-30T03:58:48.059Z"
+  },
+  {
+   "id": "e3162ea1921c",
+   "title": "Hits and misses: Rashford emerges as Poch's main man",
+   "link": "https://www.skysports.com/football/news/12040/13626519/premier-league-hits-and-misses-marcus-rashford-emerges-as-mauricio-pochettinos-main-man",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-12-29T23:00:00.000Z",
+   "firstSeen": "2026-12-31T04:08:21.447Z"
   },
   {
    "id": "181a8109f553",
@@ -6456,28 +6588,6 @@
    "section": "world",
    "published": "2026-12-24T05:00:52.000Z",
    "firstSeen": "2026-12-24T12:54:18.842Z"
-  },
-  {
-   "id": "c9af79dfec0d",
-   "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
-   "link": "https://www.theguardian.com/football/2026/dec/23/sophia-wilson-portland-thorns-departure-nwsl-uswnt",
-   "snippet": "Forward leaves as club’s second-highest goalscorer Olympic champion won league title and MVP in 2022 San Diego, Angel City, Denver among possible moves United States international forward Sophia Wilson will not return to the Portland…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-12-24T03:18:04.000Z",
-   "firstSeen": "2026-12-24T12:54:18.842Z"
-  },
-  {
-   "id": "351a0252e700",
-   "title": "Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
-   "link": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty",
-   "snippet": "Al-Nassr defeats Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait Former Socceroos and Tottenham manager wins 22nd career trophy Ange Postecoglou, who declared famously that he always wins a trophy in his second season at any football…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-12-24T01:41:10.000Z",
-   "firstSeen": "2026-12-24T03:57:22.613Z"
   }
  ]
 }
