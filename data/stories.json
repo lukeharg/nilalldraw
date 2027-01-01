@@ -1,6 +1,336 @@
 {
  "stories": [
   {
+   "id": "1b6331a699fc",
+   "title": "Everton have been in more difficult positions before - Moyes",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o",
+   "snippet": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2027-01-01T22:55:23.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "7300cb0e9ddf",
+   "title": "I'm happy to have Calvert-Lewin - Farke",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o",
+   "snippet": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2027-01-01T22:46:49.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "b8e1f1fd3c57",
+   "title": "My family received death threats - Calvert-Lewin",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no",
+   "snippet": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2027-01-01T22:44:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "ba0c712b8c29",
+   "title": "Leeds beat struggling Everton to jump into top four",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o",
+   "snippet": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2027-01-01T22:39:12.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "15fdbdd45b31",
+   "title": "Leeds United 3-1 Everton: Premier League – as it happened",
+   "link": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
+   "snippet": "Everton offered little in the way of resistance as Noah Okafor, Sean Longstaff and Dominic Calvert-Lewin scored the goals that moved Leeds into fourth place Read Aaron Bower’s match report from Elland Road Championship news: The full-time…",
+   "source": "The Guardian",
+   "sourceId": "guardian-premier-league",
+   "section": "premier-league",
+   "published": "2027-01-01T22:35:38.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "adaadf6b6e14",
+   "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
+   "link": "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+   "snippet": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2027-01-01T22:30:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "b69fee6375b3",
+   "title": "Leeds latest: Redknapp calls CL hopes 'a reality' - but where will Leeds finish?",
+   "link": "https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2027-01-01T22:30:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "d3308b1189f1",
+   "title": "Papers: Man Utd open talks for defender amid PSG interest",
+   "link": "https://www.skysports.com/football/news/12040/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
+   "snippet": "The top stories and transfer rumours from Saturday's newspapers...",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2027-01-01T22:15:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "126d76a59058",
+   "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+   "link": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+   "snippet": "Leeds’s push for European football continued at pace with another statement victory, as they began the new year with a comfortable win over an Everton side whose winless run in the league has now stretched to nine matches. Daniel Farke’s…",
+   "source": "The Guardian",
+   "sourceId": "guardian-premier-league",
+   "section": "premier-league",
+   "published": "2027-01-01T22:03:05.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "9617c4545365",
+   "title": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
+   "link": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
+   "snippet": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2027-01-01T22:00:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "9849a39e8ac3",
+   "title": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
+   "link": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2027-01-01T22:00:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "41ccf455247d",
+   "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po",
+   "snippet": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2027-01-01T20:17:58.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "3d13a9085f3d",
+   "title": "Championship round-up: Leaders Boro crush Preston; WBA beat Stoke to go second",
+   "link": "https://www.skysports.com/football/burnley-vs-sheffield-united/live/560788",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2027-01-01T19:50:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "a62fbc69d114",
+   "title": "Burnley match 2026 home win total with New Year's Day fightback",
+   "link": "https://www.skysports.com/football/burnley-vs-sheffield-united/report/560788",
+   "snippet": "Burnley began the new year with a dramatic comeback from two goals down to beat Sheffield United 4-2.",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2027-01-01T19:20:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "14d50aa2344b",
+   "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no",
+   "snippet": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2027-01-01T19:08:26.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "ef5ebb7dac67",
+   "title": "Lazio: 2026 in review – Gattuso turns crisis into a title race",
+   "link": "https://football-italia.net/lazio-2026-in-review-gattuso-turns-crisis/",
+   "snippet": "Lazio’s 2026 began with an empty Olimpico and ended with a trophy. Between those two...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2027-01-01T19:00:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "858a64824eb0",
+   "title": "Napoli: 2026 in review – Conte’s exit and a difficult centenary year",
+   "link": "https://football-italia.net/napoli-2026-in-review-contes-exit-centenary/",
+   "snippet": "Napoli’s centenary year was supposed to be a celebration. Instead, 2026 brought the departure of...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2027-01-01T18:00:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "0f53c35f6a47",
+   "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
+   "link": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
+   "snippet": "West Brom defeat Stoke and leapfrog them to second Burnley come from two down to beat Sheffield United Middlesbrough strengthened their position at the top of the Championship table as they thrashed Preston 7-1 to claim their biggest…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2027-01-01T17:53:33.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "6c299f2ff94a",
+   "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
+   "link": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+   "snippet": "The Three Lions pub in Bedminster, a mile down the road from Ashton Gate, has made a habit of welcoming new managers to the city and this week it was no different. Outside, a colourful pop-art poster depicts Aaron Ramsey as a superhero,…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2027-01-01T17:10:35.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "b96e8fb567f8",
+   "title": "Premier League team news: predicted lineups for the weekend action",
+   "link": "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action",
+   "snippet": "It’s top versus bottom as Arsenal host Ipswich while Manchester United bid for a third straight win at Brighton Saturday 12.30pm TNT Sports 1 Venue Amex Stadium",
+   "source": "The Guardian",
+   "sourceId": "guardian-premier-league",
+   "section": "premier-league",
+   "published": "2027-01-01T17:06:44.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "378035f2acab",
+   "title": "Watch Leeds United vs Everton: FREE streams and TV channels",
+   "link": "https://www.fourfourtwo.com/competition/watch-leeds-united-vs-everton-premier-league-2026-27",
+   "snippet": "Here's how to watch Leeds United vs Everton for free online from anywhere, as the new year begins in the Premier League.",
+   "source": "FourFourTwo",
+   "sourceId": "fourfourtwo",
+   "section": "world",
+   "published": "2027-01-01T17:00:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "c661767d1898",
+   "title": "Como: 2026 in review – The journey continues with Champions League football",
+   "link": "https://football-italia.net/como-2026-in-review-the-journey-continues/",
+   "snippet": "No club in Italy can look back on 2026 with more pride than Como. Cesc...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2027-01-01T17:00:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "fe27a984d28d",
+   "title": "“I arrived in Newcastle at 17 and walked through the turnstiles with the fans. Seeing them win the League Cup was special” Tim Krul on his Geordie connection and proving the doubters wrong at Norwich",
+   "link": "https://www.fourfourtwo.com/person/player/i-arrived-in-newcastle-at-17-and-walked-through-the-turnstiles-with-the-fans-seeing-them-win-the-league-cup-was-special-tim-krul-on-his-geordie-connection-and-proving-the-doubters-wrong-at-norwich",
+   "snippet": "Tim Krul reflects on watching the Magpies end their trophy drought at Wembley, and the faith Daniel Farke showed in him that revived his career",
+   "source": "FourFourTwo",
+   "sourceId": "fourfourtwo",
+   "section": "world",
+   "published": "2027-01-01T17:00:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "eb45d52f4352",
+   "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o",
+   "snippet": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2027-01-01T16:52:59.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "73c9c555a9c2",
+   "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+   "link": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+   "snippet": "South African club ‘deeply saddened’ after player dies of head injury sustained on 19 December The Brazilian forward Arthur Sales has died at the age of 24 after sustaining a head injury in training with his South African club Mamelodi…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2027-01-01T16:51:59.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "72bfb7cbf499",
+   "title": "Juventus: 2026 in review – Boardroom change, Europa League and a December revival",
+   "link": "https://football-italia.net/juventus-2026-in-review-boardroom-europa/",
+   "snippet": "Another year of upheaval at Juventus. The Bianconeri finished sixth, missed out on the Champions...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2027-01-01T16:00:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "6e0b3c8f86a3",
+   "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo",
+   "snippet": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2027-01-01T15:44:39.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "c18605d245fe",
+   "title": "Buy, Hold, Sell - or AVOID: FPL expert reveals New Year transfers cheat sheet",
+   "link": "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-new-year-transfers-cheat-sheet",
+   "snippet": "FourFourTwo's dedicated FPL columnist, and one of the top players in the world, BigManBakar gives his buy, hold or sell verdict for GW19",
+   "source": "FourFourTwo",
+   "sourceId": "fourfourtwo",
+   "section": "world",
+   "published": "2027-01-01T15:17:18.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "dadfe7d5f98c",
+   "title": "NEW ISSUE: Eric Cantona Exclusive: I regret nothing from my career PLUS Alan Shearer looks back on his goals, Michael Owen and Harry Redknapp on crossing divides, on the road with non league's biggest character. ALSO Brad Friedel answers your questions",
+   "link": "https://www.fourfourtwo.com/team/new-issue-eric-cantona-exclusive-i-regret-nothing-from-my-career-plus-alan-shearer-looks-back-on-his-goals-michael-owen-and-harry-redknapp-on-crossing-divides-on-the-road-with-non-leagues-biggest-character-also-brad-friedel-answers-your-questions",
+   "snippet": "Get your hands on the latest issue of FourFourTwo magazine – available in print or on your device now",
+   "source": "FourFourTwo",
+   "sourceId": "fourfourtwo",
+   "section": "world",
+   "published": "2027-01-01T15:00:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "e2317e2b59ef",
+   "title": "Roma: 2026 in review – Gasperini brings the Champions League back to the capital",
+   "link": "https://football-italia.net/roma-2026-in-review-gasperini-ucl/",
+   "snippet": "Gian Piero Gasperini’s first year in Rome delivered exactly what the Friedkins wanted: a return...",
+   "source": "Football Italia",
+   "sourceId": "football-italia",
+   "section": "world",
+   "published": "2027-01-01T15:00:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
    "id": "0b39a4c25407",
    "title": "Millwall v Wolves, transfer window opens, Gabriel ‘fulfilling dream’ at Madrid: football news – live",
    "link": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
@@ -10,6 +340,17 @@
    "section": "premier-league",
    "published": "2027-01-01T14:02:25.000Z",
    "firstSeen": "2027-01-01T14:05:27.012Z"
+  },
+  {
+   "id": "2059a0741880",
+   "title": "Pochettino thanks Pogba for defence of Manchester United squad from pundit barbs",
+   "link": "https://www.theguardian.com/football/2027/jan/01/pochettino-thanks-pogba-for-defence-of-manchester-united-squad-from-pundit-barbs",
+   "snippet": "Frenchman says former United players ‘killing’ the side Pochettino: ‘The team really appreciate the support’ Mauricio Pochettino has thanked Paul Pogba for his defence of Manchester United’s squad from the criticism of Roy Keane, Gary…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2027-01-01T14:00:21.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
   },
   {
    "id": "2431af3e16e0",
@@ -342,6 +683,17 @@
    "firstSeen": "2026-12-31T22:54:58.532Z"
   },
   {
+   "id": "08f24185d270",
+   "title": "When Scotland Met Boston",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m003621b",
+   "snippet": "Tartan Army tales from the World Cup. Cheers, beers and a match made in Massachusetts",
+   "source": "BBC Sport",
+   "sourceId": "bbc-football",
+   "section": "world",
+   "published": "2026-12-31T19:00:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
    "id": "5c2854902728",
    "title": "Como rule out Ramón sale to Arsenal or Chelsea as Real Madrid wait",
    "link": "https://football-italia.net/como-rule-out-ramon-sale-buyback/",
@@ -648,6 +1000,17 @@
    "section": "world",
    "published": "2026-12-31T13:13:57.000Z",
    "firstSeen": "2026-12-31T13:37:06.412Z"
+  },
+  {
+   "id": "f95255f7e296",
+   "title": "Newcastle latest: Jaissle admits Burn suspension a 'big loss'",
+   "link": "https://www.skysports.com/football/live-blog/12040/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "snippet": "",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2026-12-31T13:02:00.000Z",
+   "firstSeen": "2027-01-01T22:58:24.870Z"
   },
   {
    "id": "be24e895e0b6",
@@ -6621,116 +6984,6 @@
    "section": "world",
    "published": "2026-12-26T06:07:10.000Z",
    "firstSeen": "2026-12-26T12:03:05.869Z"
-  },
-  {
-   "id": "d605eaa52541",
-   "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
-   "link": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
-   "snippet": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-12-25T22:30:05.000Z",
-   "firstSeen": "2026-12-26T03:41:06.041Z"
-  },
-  {
-   "id": "ec79a6e10968",
-   "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-   "link": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-   "snippet": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est…",
-   "source": "The Guardian",
-   "sourceId": "guardian-football",
-   "section": "world",
-   "published": "2026-12-25T22:30:04.000Z",
-   "firstSeen": "2026-12-26T03:41:06.041Z"
-  },
-  {
-   "id": "454aea5861aa",
-   "title": "Serie A stars out of contract in 2027: From Çalhanoğlu to De Bruyne",
-   "link": "https://football-italia.net/serie-a-stars-out-of-contract-in-2027/",
-   "snippet": "Some of the biggest names in Serie A are heading into the final six months...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-25T19:00:00.000Z",
-   "firstSeen": "2026-12-25T22:16:08.508Z"
-  },
-  {
-   "id": "ab2c7627a74f",
-   "title": "Serie A as Christmas films: From Lazio’s Wonderful Life to Inter’s Die Hard",
-   "link": "https://football-italia.net/serie-a-as-christmas-films/",
-   "snippet": "With Serie A on its Christmas break, there is plenty of time for festive films...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-25T18:00:00.000Z",
-   "firstSeen": "2026-12-25T22:16:08.508Z"
-  },
-  {
-   "id": "572c7a9a67bb",
-   "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-   "link": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
-   "snippet": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. Yet…",
-   "source": "The Guardian",
-   "sourceId": "guardian-premier-league",
-   "section": "premier-league",
-   "published": "2026-12-25T17:00:00.000Z",
-   "firstSeen": "2026-12-25T22:16:08.508Z"
-  },
-  {
-   "id": "8eca25c4c9b5",
-   "title": "How to watch Boxing Day Football 2026: The 7 matches you can't miss",
-   "link": "https://www.fourfourtwo.com/competition/watch-boxing-day-football-2026-the-7-matches-you-cant-miss",
-   "snippet": "Get ready for Boxing Day football 2026 with the seven matches you have to watch.",
-   "source": "FourFourTwo",
-   "sourceId": "fourfourtwo",
-   "section": "world",
-   "published": "2026-12-25T17:00:00.000Z",
-   "firstSeen": "2026-12-25T22:16:08.508Z"
-  },
-  {
-   "id": "d15cdd2b8231",
-   "title": "Enjoy your Panettone: The Serie A coaches still under pressure",
-   "link": "https://football-italia.net/enjoy-panettone-serie-a-coaches-pressure/",
-   "snippet": "They might have made it to Christmas, but how much further can they actually go?...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-25T17:00:00.000Z",
-   "firstSeen": "2026-12-25T22:16:08.508Z"
-  },
-  {
-   "id": "df91f250ba47",
-   "title": "“I would love to have stayed at Manchester United, I had a five-year contract but wasn’t getting the opportunities I wanted. I made the right decision” Diego Forlan reveals why he walked away from Old Trafford",
-   "link": "https://www.fourfourtwo.com/person/player/i-would-love-to-have-stayed-at-manchester-united-i-had-a-five-year-contract-but-wasnt-getting-the-opportunities-i-wanted-i-made-the-right-decision-diego-forlan-reveals-why-he-walked-away-from-old-trafford",
-   "snippet": "Diego Forlan looks back on his favourite memory at Old Trafford during the 2002/03 title-winning campaign, and explains what eventually forced him out",
-   "source": "FourFourTwo",
-   "sourceId": "fourfourtwo",
-   "section": "world",
-   "published": "2026-12-25T17:00:00.000Z",
-   "firstSeen": "2026-12-25T22:16:08.508Z"
-  },
-  {
-   "id": "b7c31dcf40ac",
-   "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
-   "link": "https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
-   "snippet": "The top stories and transfer rumours from Saturday's newspapers...",
-   "source": "Sky Sports",
-   "sourceId": "sky-sports",
-   "section": "world",
-   "published": "2026-12-25T16:35:00.000Z",
-   "firstSeen": "2026-12-25T22:16:08.508Z"
-  },
-  {
-   "id": "07285da5e9cf",
-   "title": "Serie A’s wildest scorelines of 2026: Six-goal routs and 4-4 thrillers",
-   "link": "https://football-italia.net/six-goal-routs-and-4-4-thrillers-serie-a/",
-   "snippet": "Serie A served up 1,032 goals in 374 games in 2026, an average of 2.76...",
-   "source": "Football Italia",
-   "sourceId": "football-italia",
-   "section": "world",
-   "published": "2026-12-25T16:00:00.000Z",
-   "firstSeen": "2026-12-25T22:16:08.508Z"
   }
  ]
 }
