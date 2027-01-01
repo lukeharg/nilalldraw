@@ -1,6 +1,28 @@
 {
  "stories": [
   {
+   "id": "caf504879395",
+   "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+   "link": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+   "snippet": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society…",
+   "source": "The Guardian",
+   "sourceId": "guardian-football",
+   "section": "world",
+   "published": "2027-01-01T00:00:05.000Z",
+   "firstSeen": "2027-01-01T04:26:40.038Z"
+  },
+  {
+   "id": "dd21b3e1f4f5",
+   "title": "Premier League: 10 things to look out for this weekend",
+   "link": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
+   "snippet": "Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exit Latest table | Top scorers | Follow us on TikTok too Victory at Elland Road on Friday night would propel Leeds into the…",
+   "source": "The Guardian",
+   "sourceId": "guardian-premier-league",
+   "section": "premier-league",
+   "published": "2027-01-01T00:00:05.000Z",
+   "firstSeen": "2027-01-01T04:26:40.038Z"
+  },
+  {
    "id": "d00c7b826c81",
    "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
    "link": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
@@ -6665,17 +6687,6 @@
    "section": "world",
    "published": "2026-12-25T06:00:00.000Z",
    "firstSeen": "2026-12-25T12:46:25.662Z"
-  },
-  {
-   "id": "8cc434179f6b",
-   "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo",
-   "snippet": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-   "source": "BBC Sport",
-   "sourceId": "bbc-football",
-   "section": "world",
-   "published": "2026-12-24T23:02:45.000Z",
-   "firstSeen": "2026-12-25T03:43:16.287Z"
   }
  ]
 }
