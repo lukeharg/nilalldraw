@@ -1,6 +1,28 @@
 {
  "stories": [
   {
+   "id": "15d6f51bf0e2",
+   "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
+   "snippet": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2027-01-01T23:51:39.000Z",
+   "firstSeen": "2027-01-02T03:55:37.943Z"
+  },
+  {
+   "id": "1f5b9184053b",
+   "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo",
+   "snippet": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+   "source": "BBC Sport",
+   "sourceId": "bbc-premier-league",
+   "section": "premier-league",
+   "published": "2027-01-01T23:17:56.000Z",
+   "firstSeen": "2027-01-02T03:55:37.943Z"
+  },
+  {
    "id": "1b6331a699fc",
    "title": "Everton have been in more difficult positions before - Moyes",
    "link": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o",
@@ -76,6 +98,17 @@
    "section": "world",
    "published": "2027-01-01T22:30:00.000Z",
    "firstSeen": "2027-01-01T22:58:24.870Z"
+  },
+  {
+   "id": "eda55d73cd58",
+   "title": "Calvert-Lewin: Scoring against Everton was about more than football",
+   "link": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+   "snippet": "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
+   "source": "Sky Sports",
+   "sourceId": "sky-sports",
+   "section": "world",
+   "published": "2027-01-01T22:17:00.000Z",
+   "firstSeen": "2027-01-02T03:55:37.943Z"
   },
   {
    "id": "d3308b1189f1",
